@@ -1,0 +1,61 @@
+Thu Dec 31 14:45:19 2026       
++-----------------------------------------------------------------------------------------+
+| NVIDIA-SMI 620.73.04              KMD Version: 620.73.04     CUDA UMD Version: 13.5     |
++-----------------------------------------+------------------------+----------------------+
+| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |
+|                                         |                        |               MIG M. |
+|=========================================+========================+======================|
+|   0  NVIDIA GeForce RTX 5060 ...    Off |   00000000:02:00.0  On |                  N/A |
+| N/A   42C    P8              7W /   50W |     848MiB /   8151MiB |      0%      Default |
+|                                         |                        |                  N/A |
++-----------------------------------------+------------------------+----------------------+
+
++-----------------------------------------------------------------------------------------+
+| Processes:                                                                              |
+|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |
+|        ID   ID                                                               Usage      |
+|=========================================================================================|
+|    0   N/A  N/A            2067      G   /usr/lib/xorg/Xorg                      398MiB |
+|    0   N/A  N/A            3351      G   ...rack-uuid=3190708988185955192        158MiB |
+|    0   N/A  N/A            3944      G   ...rack-uuid=3190708988185955192        134MiB |
+|    0   N/A  N/A           56861      G   ...rack-uuid=3190708988185955192        103MiB |
++-----------------------------------------------------------------------------------------+
+nvcc not on PATH
+kernel 6.8.0-163-generic python /home/z/miniconda3/envs/lerobot/bin/python cpu 20
+free disk GiB 27
+MemTotal:       32274324 kB
+MemAvailable:   24733472 kB
+NVRM version: NVIDIA UNIX Open Kernel Module for x86_64  620.73.04  Release Build  (dvs-builder@U22-I3-C08-04-1)  Sat Nov 14 00:32:02 UTC 2026
+Model: 		 NVIDIA GeForce RTX 5060 Laptop GPU
+Bus Location: 	 0000:02:00.0
+Device Minor: 	 0
+GPU Excluded:	 No
+modules ['nvidia_uvm', 'nvidia', 'nvidia_drm', 'nvidia_modeset']
+CUDA_VISIBLE_DEVICES None
+NVIDIA_VISIBLE_DEVICES None
+/dev/nvidia0 True read/write True
+/dev/nvidiactl True read/write True
+/dev/nvidia-uvm True read/write True
+/dev/dri True read/write False
+/usr/lib/x86_64-linux-gnu/libcuda.so.620.73.04
+/usr/lib/x86_64-linux-gnu/libnvidia-ml.so.620.73.04
+smi 0 name, driver_version, memory.total [MiB], memory.free [MiB], utilization.gpu [%]
+NVIDIA GeForce RTX 5060 Laptop GPU, 620.73.04, 8151 MiB, 6896 MiB, 0 %
+cuInit 0 b'CUDA_SUCCESS'
+Torch 2.10.0+cu128 CUDA 12.8 True count 1
+CUDA memory free,total (7132413952, 8118992896)
+CUDA check passed NVIDIA GeForce RTX 5060 Laptop GPU
+记录目录 /home/z/Documents/Research/90_共享实验资源/公式试算记录/cuda-20261231T064522Z-931fce7d
+执行设备 cuda:0 NVIDIA GeForce RTX 5060 Laptop GPU
+A05 202 max_abs 1.1102230246251565e-16 PASS
+H03 45248 max_abs 1.1102230246251565e-16 PASS
+3.1 156 max_abs 0.0 PASS
+2.5_synthetic 1024 max_abs 1.3877787807814457e-17 PASS
+CUDA passed cuda-20261231T064522Z-931fce7d
+A05 202 与 CPU 基准的最大绝对差 0.0
+H03 45248 与 CPU 基准的最大绝对差 0.0
+3.1 156 与 CPU 基准的最大绝对差 0.0
+2.5_synthetic 1024 与 CPU 基准的最大绝对差 1.3877787807814457e-17
+CUDA 核对通过 cuda-20261231T064522Z-931fce7d 总数 46630
+exit=0

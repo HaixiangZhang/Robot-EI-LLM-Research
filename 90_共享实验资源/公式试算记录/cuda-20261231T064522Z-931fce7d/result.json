@@ -1,0 +1,89 @@
+{
+  "run": "cuda-20261231T064522Z-931fce7d",
+  "requested": "cuda",
+  "started_utc": "20261231T064522Z",
+  "cwd": "/home/z/Documents/Research",
+  "argv": [
+    "/home/z/miniconda3/envs/lerobot/bin/python",
+    "-IB",
+    "/home/z/Documents/Research/90_共享实验资源/公式试算.py",
+    "--device",
+    "cuda"
+  ],
+  "python": "3.12.13 | packaged by Anaconda, Inc. | (main, Jul  9 2026, 14:38:16) [GCC 14.3.0]",
+  "interpreter": "/home/z/miniconda3/envs/lerobot/bin/python",
+  "platform": "Linux-6.8.0-163-generic-x86_64-with-glibc2.35",
+  "torch": "2.10.0+cu128",
+  "cuda": "12.8",
+  "numpy": "2.2.6",
+  "seed": 20261231,
+  "dtype": "float64",
+  "atol": 1e-10,
+  "rtol": 0,
+  "cases": {
+    "A05": {
+      "count": 202,
+      "shape": [
+        202
+      ],
+      "device": "cuda:0",
+      "max_abs": 1.1102230246251565e-16,
+      "passed": true,
+      "elapsed_s": 1.6350230000025476
+    },
+    "H03": {
+      "count": 45248,
+      "shape": [
+        448,
+        101
+      ],
+      "device": "cuda:0",
+      "max_abs": 1.1102230246251565e-16,
+      "passed": true,
+      "elapsed_s": 2.7070268530005706
+    },
+    "3.1": {
+      "count": 156,
+      "shape": [
+        156
+      ],
+      "device": "cuda:0",
+      "max_abs": 0.0,
+      "passed": true,
+      "elapsed_s": 0.05714772800274659
+    },
+    "2.5_synthetic": {
+      "count": 1024,
+      "shape": [
+        1024
+      ],
+      "device": "cuda:0",
+      "max_abs": 1.3877787807814457e-17,
+      "passed": true,
+      "elapsed_s": 0.31081049400381744
+    }
+  },
+  "status": "passed",
+  "exit": 0,
+  "sha256": {
+    "90_共享实验资源/公式试算.py": "5780d6bc8fd0530bc39da3f01fdae3eb9f893a999d33ecb621583ea303df80a1",
+    "99_历史归档/评审记录/全项目Q02/理论/E01/A05.csv": "148c4cf411fc1580c0391d992def75a87ba954ccdc7c8cd72a65d258848d133b",
+    "99_历史归档/评审记录/全项目Q02/理论/E01/H03.csv": "ec18a00b1e330f24aeab6613498c2860c9c7b0f964f7a88951896d64672a0784",
+    "03_在研论文/AIHT2027/补充07/K01/cache.json": "9c973fbb151f4e95a8b998960303c31955f7a787f8e0b078daef61788742ff78"
+  },
+  "gpu": "NVIDIA GeForce RTX 5060 Laptop GPU",
+  "capability": [
+    12,
+    0
+  ],
+  "driver": "620.73.04",
+  "device": "cuda:0",
+  "elapsed_s": 4.852710632003436,
+  "outputs": {
+    "3.1.npz": "b889c06f5b45e93f57070acd87377db5c5fe797773611d0b753bf42e74ce6ba9",
+    "H03.npz": "f057f1c8c10997c144b6ebbcf2fadeb9c284c905ef2fc5cb84677c69fc0dc80a",
+    "2.5_synthetic.npz": "a7b506e768bf2bad710cc1557c3b12ff75c87ad6cb4ce77fae31c64d9a2e17d9",
+    "公式试算.py": "5780d6bc8fd0530bc39da3f01fdae3eb9f893a999d33ecb621583ea303df80a1",
+    "A05.npz": "d952f578a1a220e1726be7d1b42e6937b200161a82783260b1163c4dee233b6b"
+  }
+}

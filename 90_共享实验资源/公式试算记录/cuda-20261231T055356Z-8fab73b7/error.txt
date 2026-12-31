@@ -1,0 +1,4 @@
+Traceback (most recent call last):
+  File "/home/z/Documents/Research/90_共享实验资源/公式试算.py", line 137, in main
+    raise RuntimeError("当前进程无法使用 CUDA，已停止。请核对本机设备访问权限。")
+RuntimeError: 当前进程无法使用 CUDA，已停止。请核对本机设备访问权限。

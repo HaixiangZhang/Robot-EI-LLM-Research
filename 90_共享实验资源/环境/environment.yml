@@ -1,0 +1,21 @@
+name: research-model
+channels:
+  - defaults
+dependencies:
+  - python=3.12.13
+  - pip
+  - pip:
+      - --extra-index-url https://download.pytorch.org/whl/cu128
+      - torch==2.10.0+cu128
+      - torchvision==0.25.0+cu128
+      - numpy==2.2.6
+      - scipy==1.18.0
+      - transformers==5.5.4
+      - huggingface-hub==1.24.0
+      - tokenizers==0.22.2
+      - diffusers==0.35.2
+      - safetensors==0.8.0
+      - accelerate==1.14.0
+      - pillow==12.3.0
+      - pyyaml==6.0.3
+      - tqdm==4.69.0

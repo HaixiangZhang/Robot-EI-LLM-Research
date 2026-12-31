@@ -1,0 +1,38 @@
+{
+  "run": "cuda-20261231T055356Z-8fab73b7",
+  "requested": "cuda",
+  "started_utc": "20261231T055356Z",
+  "cwd": "/home/z/Documents/Research",
+  "argv": [
+    "/home/z/miniconda3/envs/lerobot/bin/python",
+    "-IB",
+    "90_共享实验资源/公式试算.py",
+    "--device",
+    "cuda"
+  ],
+  "python": "3.12.13 | packaged by Anaconda, Inc. | (main, Jul  9 2026, 14:38:16) [GCC 14.3.0]",
+  "interpreter": "/home/z/miniconda3/envs/lerobot/bin/python",
+  "platform": "Linux-6.8.0-163-generic-x86_64-with-glibc2.35",
+  "torch": "2.10.0+cu128",
+  "cuda": "12.8",
+  "numpy": "2.2.6",
+  "seed": 20261231,
+  "dtype": "float64",
+  "atol": 1e-10,
+  "rtol": 0,
+  "cases": {},
+  "status": "failed",
+  "exit": 1,
+  "sha256": {
+    "90_共享实验资源/公式试算.py": "1e378e2835128cdc36644dc1615a1161fe1cba58297e4769df48d9d5147bfd31",
+    "04_同行评审/全项目Q02/理论/E01/A05.csv": "148c4cf411fc1580c0391d992def75a87ba954ccdc7c8cd72a65d258848d133b",
+    "04_同行评审/全项目Q02/理论/E01/H03.csv": "ec18a00b1e330f24aeab6613498c2860c9c7b0f964f7a88951896d64672a0784",
+    "03_在研论文/AIHT2027/补充07/K01/cache.json": "9c973fbb151f4e95a8b998960303c31955f7a787f8e0b078daef61788742ff78"
+  },
+  "error": "当前进程无法使用 CUDA，已停止。请核对本机设备访问权限。",
+  "elapsed_s": 0.003303304998553358,
+  "outputs": {
+    "error.txt": "fcf578437016c909e07f9a6c3874f4a7d227d135937ffdcef34552d5b332b8ea",
+    "公式试算.py": "1e378e2835128cdc36644dc1615a1161fe1cba58297e4769df48d9d5147bfd31"
+  }
+}

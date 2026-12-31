@@ -1,0 +1,2 @@
+/usr/bin/python3 3.10.12 1.21.5 1.8.0
+/home/z/miniconda3/envs/lerobot/bin/python 3.12.13 2.10.0+cu128 5.5.4 2.2.6 0.35.2 CUDA False

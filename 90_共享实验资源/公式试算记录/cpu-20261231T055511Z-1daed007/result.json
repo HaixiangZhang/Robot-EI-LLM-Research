@@ -1,0 +1,83 @@
+{
+  "run": "cpu-20261231T055511Z-1daed007",
+  "requested": "cpu",
+  "started_utc": "20261231T055511Z",
+  "cwd": "/home/z/Documents/Research",
+  "argv": [
+    "/home/z/miniconda3/envs/lerobot/bin/python",
+    "-IB",
+    "/home/z/Documents/Research/90_共享实验资源/公式试算.py",
+    "--device",
+    "cpu"
+  ],
+  "python": "3.12.13 | packaged by Anaconda, Inc. | (main, Jul  9 2026, 14:38:16) [GCC 14.3.0]",
+  "interpreter": "/home/z/miniconda3/envs/lerobot/bin/python",
+  "platform": "Linux-6.8.0-163-generic-x86_64-with-glibc2.35",
+  "torch": "2.10.0+cu128",
+  "cuda": "12.8",
+  "numpy": "2.2.6",
+  "seed": 20261231,
+  "dtype": "float64",
+  "atol": 1e-10,
+  "rtol": 0,
+  "cases": {
+    "A05": {
+      "count": 202,
+      "shape": [
+        202
+      ],
+      "device": "cpu",
+      "max_abs": 1.1102230246251565e-16,
+      "passed": true,
+      "elapsed_s": 0.0023627160044270568
+    },
+    "H03": {
+      "count": 45248,
+      "shape": [
+        448,
+        101
+      ],
+      "device": "cpu",
+      "max_abs": 1.1102230246251565e-16,
+      "passed": true,
+      "elapsed_s": 0.052409937998163514
+    },
+    "3.1": {
+      "count": 156,
+      "shape": [
+        156
+      ],
+      "device": "cpu",
+      "max_abs": 0.0,
+      "passed": true,
+      "elapsed_s": 0.003812306997133419
+    },
+    "2.5_synthetic": {
+      "count": 1024,
+      "shape": [
+        1024
+      ],
+      "device": "cpu",
+      "max_abs": 1.0408340855860843e-17,
+      "passed": true,
+      "elapsed_s": 0.03842498500307556
+    }
+  },
+  "status": "passed",
+  "exit": 0,
+  "sha256": {
+    "90_共享实验资源/公式试算.py": "1e378e2835128cdc36644dc1615a1161fe1cba58297e4769df48d9d5147bfd31",
+    "04_同行评审/全项目Q02/理论/E01/A05.csv": "148c4cf411fc1580c0391d992def75a87ba954ccdc7c8cd72a65d258848d133b",
+    "04_同行评审/全项目Q02/理论/E01/H03.csv": "ec18a00b1e330f24aeab6613498c2860c9c7b0f964f7a88951896d64672a0784",
+    "03_在研论文/AIHT2027/补充07/K01/cache.json": "9c973fbb151f4e95a8b998960303c31955f7a787f8e0b078daef61788742ff78"
+  },
+  "device": "cpu",
+  "elapsed_s": 0.09919270499813138,
+  "outputs": {
+    "3.1.npz": "b889c06f5b45e93f57070acd87377db5c5fe797773611d0b753bf42e74ce6ba9",
+    "H03.npz": "f057f1c8c10997c144b6ebbcf2fadeb9c284c905ef2fc5cb84677c69fc0dc80a",
+    "2.5_synthetic.npz": "9b3200791f6d3f9040eb5409f294642ee23f0b40eb114fa15c52de702cbee8fd",
+    "公式试算.py": "1e378e2835128cdc36644dc1615a1161fe1cba58297e4769df48d9d5147bfd31",
+    "A05.npz": "d952f578a1a220e1726be7d1b42e6937b200161a82783260b1163c4dee233b6b"
+  }
+}

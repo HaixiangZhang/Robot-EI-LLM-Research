@@ -1,0 +1,1082 @@
+{
+  "课题": {
+    "1.1": {
+      "03_在研论文/AIHT2027/1.1_AMDOpenKDA/复现/前置/R04/results.json": "e8376be0ac1d6db1ce4239626c0c8415cac3b6f365b642a924725dc838c7c151",
+      "03_在研论文/AIHT2027/1.1_AMDOpenKDA/复现/前置/R04/run.py": "40e28f09c71360212ee275c06f64324087cf13fc0a326075409008a30326238d",
+      "03_在研论文/AIHT2027/1.1_AMDOpenKDA/复现/实验.csv": "615f2c04704760044cbe47af44553e7847f00368cef2845b7823f781a77420d3",
+      "03_在研论文/AIHT2027/1.1_AMDOpenKDA/复现/实验/D01/meta.json": "028b8ab6be20c0ee207362bd4d4df2d853bbaeea2a7bfba52abe3d6b9a74751d",
+      "03_在研论文/AIHT2027/1.1_AMDOpenKDA/复现/实验/D01/result.json": "0ae02bafa13c74ddd4799029e11478acbd0326f58041252a7b5e0284884e2d08",
+      "03_在研论文/AIHT2027/1.1_AMDOpenKDA/复现/证据.csv": "d8e2869285b37fa3b725ca98222149fae6abcb2d40aab3afba200291e855a02c",
+      "03_在研论文/AIHT2027/补充07/L01/batch.json": "13849c555a26b58e1e58e6c79a791bf9bd0012fd99c420a99890208d9bf47a6f",
+      "03_在研论文/AIHT2027/补充07/L01/fault.json": "acb50e0770bf564bbda22a1e06cb2a5f3bd89ceca7db5543d1a1557c3c3ed055",
+      "03_在研论文/AIHT2027/补充07/L01/layer0.npz": "8d5130459d6ec8d2929bb4ebef3dc1b7b36a584b83998c920e4232346dd40418",
+      "03_在研论文/AIHT2027/补充07/L01/layer13.npz": "44e0fce9633d395f7f9758c27b37c8568d0bd06289bc45832f8b7e2bbef2ddd6",
+      "03_在研论文/AIHT2027/补充07/L01/layer27.npz": "8db82d42a947670455573e14cea9a84b8d44f5043a9dbe6fd058f4fe3e044d18",
+      "03_在研论文/AIHT2027/补充07/L01/meta.json": "f7c0206068d8e7f6d2289c9eae272dcf68d6ba8e583fa7fa9a3f82f5a4a30387",
+      "03_在研论文/AIHT2027/补充07/L01/trajectory.json": "7c1a15512bddf5fbca1d42a8e212c2493c1756cb296364d2b07d67fa53c1b8ef",
+      "03_在研论文/AIHT2027/补充07/base.py": "957ed5c9e7f2cef107369ea1afa58929c0e033b8daa76e49942f69e0f5d0c41d",
+      "03_在研论文/AIHT2027/补充07/check.py": "0a1094957325fde141db1978daa472a59a22d47de0db0d2225847db6351b1244",
+      "03_在研论文/AIHT2027/补充07/language.py": "6fe618cd148ccb0f192f342347c876a31444a1da045da2af6dd02b976be8724b",
+      "03_在研论文/AIHT2027/补充07/冻结.sha256": "300f9afe056d0a8e6ddec209512706fd82d7d08de8e5da5b2c5e3e671e4673d9",
+      "03_在研论文/AIHT2027/补充07/实验.csv": "19794ee32ae424a073ada2e0bcd05608933712c75346146636f09eaeea6bc927",
+      "03_在研论文/AIHT2027/补充07/方案.md": "435b00967455d82eab0f6f5de3cb76da0d3c9e8c150e79c9737622def82a434f",
+      "03_在研论文/AIHT2027/补充07/证据.csv": "f35ee88f8a7ce8aba3e6c6bcdb1fa2ea6cfa1c50da1c89f32a7c13e372a5cd10"
+    },
+    "2.2": {
+      "03_在研论文/AIHT2027/2.2_投机解码蒸馏与自适应Serving/复现/前置/R04/linear.py": "63e0051055eee4bc32ec75738f078ce264c57f4bf0d7d1937b23bc79488814c4",
+      "03_在研论文/AIHT2027/2.2_投机解码蒸馏与自适应Serving/复现/前置/R04/ngram.json": "3d5bfecc7c0ef52bbedac4089c204b489d6b24e7b7946801e5aa9c7f8d1b0b11",
+      "03_在研论文/AIHT2027/2.2_投机解码蒸馏与自适应Serving/复现/前置/R04/ngram_repeat.json": "9fee0e8dabee1a82ad8d2be1dad779a0bcc642f15a32fcb128fc28fa3f0a84b9",
+      "03_在研论文/AIHT2027/2.2_投机解码蒸馏与自适应Serving/复现/前置/R04/plain.json": "058b32bc9b77669c08a5080717f7ac88a7a41e1273bc58621e7769693fb16a7e",
+      "03_在研论文/AIHT2027/2.2_投机解码蒸馏与自适应Serving/复现/前置/R04/plain_repeat.json": "454d43ca5b10fda52785dabbb0d580d44390323168df67a28e5c9bd198e4b9e8",
+      "03_在研论文/AIHT2027/2.2_投机解码蒸馏与自适应Serving/复现/前置/R04/results.json": "c9fa20ea962c172578e8fa019896fc1a7b9a378e8dcbccc0ad87ad223fb79d03",
+      "03_在研论文/AIHT2027/2.2_投机解码蒸馏与自适应Serving/复现/前置/R04/run.py": "4f04c0751ccf4167a081c76858c934d7395558bee7fad8fc92d5364de781932b",
+      "03_在研论文/AIHT2027/2.2_投机解码蒸馏与自适应Serving/复现/实验.csv": "72b5e67193d36bf6049aef3bbd57608d86dfde83a039a23825a6a9c34fa24cb3",
+      "03_在研论文/AIHT2027/2.2_投机解码蒸馏与自适应Serving/复现/实验/D01/meta.json": "9ede514843a381970767c54144b5948dc7b25933896e372fbf3a404802c28e19",
+      "03_在研论文/AIHT2027/2.2_投机解码蒸馏与自适应Serving/复现/实验/D01/result.json": "5dc0c0da2dec2d614e9d2d9cfd2d992103a7ac60e734af81b93428a378b4f2c2",
+      "03_在研论文/AIHT2027/2.2_投机解码蒸馏与自适应Serving/复现/证据.csv": "7f46aa64d46aa3b748e20b31058f4eb0cfe5535cc9349f2554e2222a920c5f30",
+      "03_在研论文/AIHT2027/补充07/L01/batch.json": "13849c555a26b58e1e58e6c79a791bf9bd0012fd99c420a99890208d9bf47a6f",
+      "03_在研论文/AIHT2027/补充07/L01/fault.json": "acb50e0770bf564bbda22a1e06cb2a5f3bd89ceca7db5543d1a1557c3c3ed055",
+      "03_在研论文/AIHT2027/补充07/L01/layer0.npz": "8d5130459d6ec8d2929bb4ebef3dc1b7b36a584b83998c920e4232346dd40418",
+      "03_在研论文/AIHT2027/补充07/L01/layer13.npz": "44e0fce9633d395f7f9758c27b37c8568d0bd06289bc45832f8b7e2bbef2ddd6",
+      "03_在研论文/AIHT2027/补充07/L01/layer27.npz": "8db82d42a947670455573e14cea9a84b8d44f5043a9dbe6fd058f4fe3e044d18",
+      "03_在研论文/AIHT2027/补充07/L01/meta.json": "f7c0206068d8e7f6d2289c9eae272dcf68d6ba8e583fa7fa9a3f82f5a4a30387",
+      "03_在研论文/AIHT2027/补充07/L01/trajectory.json": "7c1a15512bddf5fbca1d42a8e212c2493c1756cb296364d2b07d67fa53c1b8ef",
+      "03_在研论文/AIHT2027/补充07/base.py": "957ed5c9e7f2cef107369ea1afa58929c0e033b8daa76e49942f69e0f5d0c41d",
+      "03_在研论文/AIHT2027/补充07/check.py": "0a1094957325fde141db1978daa472a59a22d47de0db0d2225847db6351b1244",
+      "03_在研论文/AIHT2027/补充07/language.py": "6fe618cd148ccb0f192f342347c876a31444a1da045da2af6dd02b976be8724b",
+      "03_在研论文/AIHT2027/补充07/冻结.sha256": "300f9afe056d0a8e6ddec209512706fd82d7d08de8e5da5b2c5e3e671e4673d9",
+      "03_在研论文/AIHT2027/补充07/实验.csv": "19794ee32ae424a073ada2e0bcd05608933712c75346146636f09eaeea6bc927",
+      "03_在研论文/AIHT2027/补充07/方案.md": "435b00967455d82eab0f6f5de3cb76da0d3c9e8c150e79c9737622def82a434f",
+      "03_在研论文/AIHT2027/补充07/证据.csv": "f35ee88f8a7ce8aba3e6c6bcdb1fa2ea6cfa1c50da1c89f32a7c13e372a5cd10"
+    },
+    "2.3": {
+      "03_在研论文/AIHT2027/2.3_AgenticRL训推协同/复现/前置/R04/results.json": "fdbd10c6d35b63ab9449497883d06e3e8dd8ab0d0a21ae3ce5e5fbd5a114b463",
+      "03_在研论文/AIHT2027/2.3_AgenticRL训推协同/复现/前置/R04/run.py": "565497d9e090f19e6ae7ddbc543e580f0158a78dbdcecb74877bcf6ee00485cf",
+      "03_在研论文/AIHT2027/2.3_AgenticRL训推协同/复现/实验.csv": "3569fd7d22274cde1781dd046b5bba9e2701e291d792579ee23392261d7c9510",
+      "03_在研论文/AIHT2027/2.3_AgenticRL训推协同/复现/实验/D01/meta.json": "8198e576ace24ab9f310423a1d4efd55a32164ef1870c2ee249f5ce0497896b6",
+      "03_在研论文/AIHT2027/2.3_AgenticRL训推协同/复现/实验/D01/result.json": "e640bec4c9789c4b4a93171c4243027ca7f88972f6f49db5e8b7f9fff648342b",
+      "03_在研论文/AIHT2027/2.3_AgenticRL训推协同/复现/补充/P02.log": "c62c32a7a3190c3c7aa0e7c28b77971f484812718c38be869f5e117ae8b141c0",
+      "03_在研论文/AIHT2027/2.3_AgenticRL训推协同/复现/补充/P02/error.txt": "39f7abcd4a15dc7bf4f52e1fb566afe405aa1a4062ae9005ad118772c39a15b3",
+      "03_在研论文/AIHT2027/2.3_AgenticRL训推协同/复现/补充/P02/meta.json": "19cbafcd69ca1e8b7740242206b7ca87424db20f377b5699772cef0ea7817b75",
+      "03_在研论文/AIHT2027/2.3_AgenticRL训推协同/复现/补充/P02/失败源码.py": "94f640b873eca50b22dda74b6ae7e48cf02f8b6c1adb85e5b594eaa915636419",
+      "03_在研论文/AIHT2027/2.3_AgenticRL训推协同/复现/补充/P03.log": "aaf7e60711f0b15d7ce8c348d3cda4ea2bb0342b63c20ce45f2a7cefdb0317e1",
+      "03_在研论文/AIHT2027/2.3_AgenticRL训推协同/复现/补充/P03/meta.json": "e0edf4536c0d93033e7f469bd4a59fbf3a5838d254c2b5c2c16344c19d3e6a76",
+      "03_在研论文/AIHT2027/2.3_AgenticRL训推协同/复现/补充/P03/raw.json": "c9c68f03e71709e9e0313cdac82705a1dccdb77159b2e5c732360b74afef7c69",
+      "03_在研论文/AIHT2027/2.3_AgenticRL训推协同/复现/补充/refresh.py": "f052c216cfbedb226f0f7e745e907f48a8e289760501b62b4181842357ec48a0",
+      "03_在研论文/AIHT2027/2.3_AgenticRL训推协同/复现/证据.csv": "e6ac13ddb67ec69d54ae59161962bc028a5b0c373882e5ef5f99312aa1345baa",
+      "03_在研论文/AIHT2027/补充07/base.py": "957ed5c9e7f2cef107369ea1afa58929c0e033b8daa76e49942f69e0f5d0c41d",
+      "03_在研论文/AIHT2027/补充07/check.py": "0a1094957325fde141db1978daa472a59a22d47de0db0d2225847db6351b1244",
+      "03_在研论文/AIHT2027/补充07/冻结.sha256": "300f9afe056d0a8e6ddec209512706fd82d7d08de8e5da5b2c5e3e671e4673d9",
+      "03_在研论文/AIHT2027/补充07/实验.csv": "19794ee32ae424a073ada2e0bcd05608933712c75346146636f09eaeea6bc927",
+      "03_在研论文/AIHT2027/补充07/方案.md": "435b00967455d82eab0f6f5de3cb76da0d3c9e8c150e79c9737622def82a434f",
+      "03_在研论文/AIHT2027/补充07/证据.csv": "f35ee88f8a7ce8aba3e6c6bcdb1fa2ea6cfa1c50da1c89f32a7c13e372a5cd10"
+    },
+    "2.5": {
+      "03_在研论文/AIHT2027/2.5_RL训推零误差/复现/balanced.py": "3dbc2f13d3068c5faca363ee774ba95336eaea57974183ab1a85e7435c02809d",
+      "03_在研论文/AIHT2027/2.5_RL训推零误差/复现/compare.py": "f5eb661eecad4b2159fc1863774dcea3e2a2938e09321ecd1093b5c1d7c802ff",
+      "03_在研论文/AIHT2027/2.5_RL训推零误差/复现/metrics.py": "362dda5c68b071f3bc0d5f2a72c1dd9ba3685409bea888826d84f844b52d7912",
+      "03_在研论文/AIHT2027/2.5_RL训推零误差/复现/run.py": "ef4928a785521a7886e9784c8f6a26ab907cddf66e47702991189f169eac76ce",
+      "03_在研论文/AIHT2027/2.5_RL训推零误差/复现/update.py": "f2d7304f103f53a9b63ad3ab7f7b181b2389146c86f103c87c179478a6767fbb",
+      "03_在研论文/AIHT2027/2.5_RL训推零误差/复现/vlaunch.py": "cfe2dbd6401143e1e5e05459c7457b720cb22a2dbb983da1a799f2cc09f56011",
+      "03_在研论文/AIHT2027/2.5_RL训推零误差/复现/冻结.sha256": "9648568954e29608f39ed20022479dcbb59e99af8724c072e5ed128dfc07d9b3",
+      "03_在研论文/AIHT2027/2.5_RL训推零误差/复现/前置/R04/results.json": "472aeceb90522ed341d0f99670054f8944b00e8cba8b825192eb179e1b6d6671",
+      "03_在研论文/AIHT2027/2.5_RL训推零误差/复现/前置/R04/run.py": "37f6ad7c7a140e91bef7c1732c8a7231196b94ef0eebe3679e9422e81a7c375e",
+      "03_在研论文/AIHT2027/2.5_RL训推零误差/复现/前置/R05/实验/D01/meta.json": "726921f43519ba9a76eeaa2439046d616a410e759d9f2dc0d2bebfb4b6b0e220",
+      "03_在研论文/AIHT2027/2.5_RL训推零误差/复现/前置/R05/实验/D01/result.json": "d070396b8b27922323a9c85716242de4d2071bc2e24eff70e3483757d482f4eb",
+      "03_在研论文/AIHT2027/2.5_RL训推零误差/复现/实验.csv": "9259e820ab7ae1c400877747e176f7228514e54babddedccd5e6ebfa25ffb570",
+      "03_在研论文/AIHT2027/2.5_RL训推零误差/复现/实验/U01/meta.json": "f96b7969ac07efa4631b66f45456e509d4ddaf7d7b0700b6b4d241c069b3e853",
+      "03_在研论文/AIHT2027/2.5_RL训推零误差/复现/实验/U01/raw.json": "f31c2f37dbbd6416006c3d4e6e4b6d4433fda91df9e8f8d3116e2e64db6e3170",
+      "03_在研论文/AIHT2027/2.5_RL训推零误差/复现/实验/U01/run.py": "ef4928a785521a7886e9784c8f6a26ab907cddf66e47702991189f169eac76ce",
+      "03_在研论文/AIHT2027/2.5_RL训推零误差/复现/实验/U01/stderr.log": "4bdc34706a7f96d8b1fa5cff56194f19f4928561639e28c7dd45c107eb0ec41e",
+      "03_在研论文/AIHT2027/2.5_RL训推零误差/复现/实验/U01/update.py": "f2d7304f103f53a9b63ad3ab7f7b181b2389146c86f103c87c179478a6767fbb",
+      "03_在研论文/AIHT2027/2.5_RL训推零误差/复现/实验/U01/冻结.sha256": "9648568954e29608f39ed20022479dcbb59e99af8724c072e5ed128dfc07d9b3",
+      "03_在研论文/AIHT2027/2.5_RL训推零误差/复现/实验/U01/配对.csv": "6e96cd7c97345a6c688a21ed993959c86c0d8716b37e25f4a10cfbb064f456d3",
+      "03_在研论文/AIHT2027/2.5_RL训推零误差/复现/实验/V01/balanced.py": "3dbc2f13d3068c5faca363ee774ba95336eaea57974183ab1a85e7435c02809d",
+      "03_在研论文/AIHT2027/2.5_RL训推零误差/复现/实验/V01/meta.json": "350d0c8c203bc39aa950823b2c863200c9df381274dc32b081e7e7bbd339c695",
+      "03_在研论文/AIHT2027/2.5_RL训推零误差/复现/实验/V01/raw.json": "4b581428112fa6c951e71f242136574a76a06e8c355fcd7b6672e8a10a9ef516",
+      "03_在研论文/AIHT2027/2.5_RL训推零误差/复现/实验/V01/stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "03_在研论文/AIHT2027/2.5_RL训推零误差/复现/实验/V01/vlaunch.py": "cfe2dbd6401143e1e5e05459c7457b720cb22a2dbb983da1a799f2cc09f56011",
+      "03_在研论文/AIHT2027/2.5_RL训推零误差/复现/实验/V01/平衡.sha256": "3591af25589bb3ca12166ee0d683e0ccc1f2d5b620b355e109a344a58b374330",
+      "03_在研论文/AIHT2027/2.5_RL训推零误差/复现/实验/V01/统计.csv": "fddc94e06399afa20032e25d2632a72c006934025ad7dd0e15e22dfcc97f9fef",
+      "03_在研论文/AIHT2027/2.5_RL训推零误差/复现/平衡.sha256": "3591af25589bb3ca12166ee0d683e0ccc1f2d5b620b355e109a344a58b374330",
+      "03_在研论文/AIHT2027/2.5_RL训推零误差/复现/核验.sha256": "cb558d7db3033511aa8e940a92db77d570d830ed8df72f8c6099cb2d640c9fe0",
+      "03_在研论文/AIHT2027/2.5_RL训推零误差/复现/补充/V02.log": "4c2e993e83712a6c40c55a4dea81d0ad1004601b5b208b4c81a21f171fb7fa1a",
+      "03_在研论文/AIHT2027/2.5_RL训推零误差/复现/补充/V02/meta.json": "13a3fba1db0c6235424b55451e8aa7ab0df487e5ac77bd74a1c993f9ee25635c",
+      "03_在研论文/AIHT2027/2.5_RL训推零误差/复现/补充/V02/raw.json": "05c0caa61919906c819abbdda50a0df93b2b5d947ea05dc4724921c153513c50",
+      "03_在研论文/AIHT2027/2.5_RL训推零误差/复现/补充/held.py": "53b650fb58e95a0dfd5e668eea3dfcbdad45adcbad8341b0aaccd2c4fc6fe4b3",
+      "03_在研论文/AIHT2027/2.5_RL训推零误差/复现/证据.csv": "2133ca5d6a36dcd482fb302a3d44d1fba030d7506005a78ce7561e8a7fc051e6",
+      "03_在研论文/AIHT2027/补充07/L01/batch.json": "13849c555a26b58e1e58e6c79a791bf9bd0012fd99c420a99890208d9bf47a6f",
+      "03_在研论文/AIHT2027/补充07/L01/fault.json": "acb50e0770bf564bbda22a1e06cb2a5f3bd89ceca7db5543d1a1557c3c3ed055",
+      "03_在研论文/AIHT2027/补充07/L01/layer0.npz": "8d5130459d6ec8d2929bb4ebef3dc1b7b36a584b83998c920e4232346dd40418",
+      "03_在研论文/AIHT2027/补充07/L01/layer13.npz": "44e0fce9633d395f7f9758c27b37c8568d0bd06289bc45832f8b7e2bbef2ddd6",
+      "03_在研论文/AIHT2027/补充07/L01/layer27.npz": "8db82d42a947670455573e14cea9a84b8d44f5043a9dbe6fd058f4fe3e044d18",
+      "03_在研论文/AIHT2027/补充07/L01/meta.json": "f7c0206068d8e7f6d2289c9eae272dcf68d6ba8e583fa7fa9a3f82f5a4a30387",
+      "03_在研论文/AIHT2027/补充07/L01/trajectory.json": "7c1a15512bddf5fbca1d42a8e212c2493c1756cb296364d2b07d67fa53c1b8ef",
+      "03_在研论文/AIHT2027/补充07/base.py": "957ed5c9e7f2cef107369ea1afa58929c0e033b8daa76e49942f69e0f5d0c41d",
+      "03_在研论文/AIHT2027/补充07/check.py": "0a1094957325fde141db1978daa472a59a22d47de0db0d2225847db6351b1244",
+      "03_在研论文/AIHT2027/补充07/language.py": "6fe618cd148ccb0f192f342347c876a31444a1da045da2af6dd02b976be8724b",
+      "03_在研论文/AIHT2027/补充07/verify_more.py": "ebd69b2bd844575302ade380df65c7415117d82878db9f638fb45f2213166d04",
+      "03_在研论文/AIHT2027/补充07/冻结.sha256": "300f9afe056d0a8e6ddec209512706fd82d7d08de8e5da5b2c5e3e671e4673d9",
+      "03_在研论文/AIHT2027/补充07/实验.csv": "19794ee32ae424a073ada2e0bcd05608933712c75346146636f09eaeea6bc927",
+      "03_在研论文/AIHT2027/补充07/方案.md": "435b00967455d82eab0f6f5de3cb76da0d3c9e8c150e79c9737622def82a434f",
+      "03_在研论文/AIHT2027/补充07/证据.csv": "f35ee88f8a7ce8aba3e6c6bcdb1fa2ea6cfa1c50da1c89f32a7c13e372a5cd10"
+    },
+    "3.1": {
+      "03_在研论文/AIHT2027/3.1_会话感知KVCache编排/复现/前置/R04/sg.json": "0167411d579e9a577c2c999836a21bac2a6c4c9948d79335c0931b04c48c344e",
+      "03_在研论文/AIHT2027/3.1_会话感知KVCache编排/复现/前置/R04/v.json": "2652a05dfdd46172f6e60c15d508affd636c0dbea02fae5fd80e674788c8099d",
+      "03_在研论文/AIHT2027/3.1_会话感知KVCache编排/复现/实验.csv": "cded7614eee3735b259b8b98eb14178642aa55ab6106252bad7ff7ef9a1f6b3f",
+      "03_在研论文/AIHT2027/3.1_会话感知KVCache编排/复现/实验/D01/meta.json": "86f4c17306a57eccf5727b29ad8549dfe051b904ebfe1c62f360942f54cc0658",
+      "03_在研论文/AIHT2027/3.1_会话感知KVCache编排/复现/实验/D01/result.json": "c61afde01ea3093bddad6a8b31f458d427daff72409635126581d175f6bac7ca",
+      "03_在研论文/AIHT2027/3.1_会话感知KVCache编排/复现/证据.csv": "3d562d5695c445f038e5528341d66f9304293db4737268138b237f18467ad813",
+      "03_在研论文/AIHT2027/补充07/K01/cache.json": "9c973fbb151f4e95a8b998960303c31955f7a787f8e0b078daef61788742ff78",
+      "03_在研论文/AIHT2027/补充07/K01/meta.json": "a4f92c6252a458197593a7472dd5aefd2094b0b002903e024077a215f6db4c65",
+      "03_在研论文/AIHT2027/补充07/K01/moe.json": "4f2f38e2449ea6a0540457880b4049b2bf806c96b3f1f81fb2ef80067e649376",
+      "03_在研论文/AIHT2027/补充07/base.py": "957ed5c9e7f2cef107369ea1afa58929c0e033b8daa76e49942f69e0f5d0c41d",
+      "03_在研论文/AIHT2027/补充07/cache.py": "6a2ef46a1574831b89e1f4889723b24c63f6a4e33731760733a0fd886ec6a1f0",
+      "03_在研论文/AIHT2027/补充07/check.py": "0a1094957325fde141db1978daa472a59a22d47de0db0d2225847db6351b1244",
+      "03_在研论文/AIHT2027/补充07/冻结.sha256": "300f9afe056d0a8e6ddec209512706fd82d7d08de8e5da5b2c5e3e671e4673d9",
+      "03_在研论文/AIHT2027/补充07/实验.csv": "19794ee32ae424a073ada2e0bcd05608933712c75346146636f09eaeea6bc927",
+      "03_在研论文/AIHT2027/补充07/方案.md": "435b00967455d82eab0f6f5de3cb76da0d3c9e8c150e79c9737622def82a434f",
+      "03_在研论文/AIHT2027/补充07/证据.csv": "f35ee88f8a7ce8aba3e6c6bcdb1fa2ea6cfa1c50da1c89f32a7c13e372a5cd10"
+    },
+    "3.2": {
+      "03_在研论文/AIHT2027/3.2_AgenticKVCache仿真器/复现/check.py": "75a533ff8ca67c5c835d259f06e2595e71052d27246e7e440c8356faa5ef6fcb",
+      "03_在研论文/AIHT2027/3.2_AgenticKVCache仿真器/复现/replay.py": "8a98c6df220682bf7b75c96a637385d68cfc638c014658560e3a30eda1368451",
+      "03_在研论文/AIHT2027/3.2_AgenticKVCache仿真器/复现/前置/R04/radix.json": "bcb0ce22871d27596374dbe0295f348f7a1c8736bdc65a6573da40dd0ce058dc",
+      "03_在研论文/AIHT2027/3.2_AgenticKVCache仿真器/复现/前置/R05/实验/D01/meta.json": "8d7a886429c7c5603fdb267da83ad8d380d423bc327dae862fa10e46c1e2f5ce",
+      "03_在研论文/AIHT2027/3.2_AgenticKVCache仿真器/复现/前置/R05/实验/D01/result.json": "b1afe12c3f77830806b4ce3c227416c488e29da8a58932687afe8dae19c9f2a7",
+      "03_在研论文/AIHT2027/3.2_AgenticKVCache仿真器/复现/前置/R05/实验/D02/meta.json": "9b8d5f99bfeadb3392c0be34dd8dc4b4ae51524b92db03194d865fbb2ff5b489",
+      "03_在研论文/AIHT2027/3.2_AgenticKVCache仿真器/复现/前置/R05/实验/D02/result.json": "ac3ca82386fc87d1eec977b2482126e74bcc48a73d0fb1c1dce8a54ed7665151",
+      "03_在研论文/AIHT2027/3.2_AgenticKVCache仿真器/复现/前置/R06/probe.py": "db6abe332fb4959707a07736fc3bede25c207cdf289f7f1da9e1e7e4cd3bab78",
+      "03_在研论文/AIHT2027/3.2_AgenticKVCache仿真器/复现/前置/R06/实验.csv": "4f04f81f5f94e9d261de1ce568226a8bc196cc90de2500627da10ecd91fd6d54",
+      "03_在研论文/AIHT2027/3.2_AgenticKVCache仿真器/复现/前置/R06/实验/D03/meta.json": "8d0f5fa052e947df83aa439c5c3da05dc6eb5a9ee5ebf7b246ada7163dba5a55",
+      "03_在研论文/AIHT2027/3.2_AgenticKVCache仿真器/复现/前置/R06/实验/D03/result.json": "c642a8bdf2c2986e50c013ffdf06848b57ad65b6a1b7a6e31e877aeb27ac5395",
+      "03_在研论文/AIHT2027/3.2_AgenticKVCache仿真器/复现/前置/R06/实验/D03/探针.txt": "a8639ac88dde21124c37f8c517f805933d235ab02c08106c149548cf98219fdb",
+      "03_在研论文/AIHT2027/3.2_AgenticKVCache仿真器/复现/实验.csv": "617d9067f6fb260d9d9636888b8b06ea56a1efade208df8fec185c856f292744",
+      "03_在研论文/AIHT2027/3.2_AgenticKVCache仿真器/复现/实验/D04/meta.json": "f4a9300fe557ccb86e11fd649dbefd71edc87bdcb732e14e5cc002d56e760600",
+      "03_在研论文/AIHT2027/3.2_AgenticKVCache仿真器/复现/实验/D04/result.json": "45c99d47089a85738db4756ff94ff0cce782d21e3374bec0ea291d64f260687c",
+      "03_在研论文/AIHT2027/3.2_AgenticKVCache仿真器/复现/实验/D04/追溯.txt": "1050dffb62813bcdb345e99da31d51aa98064e745238464b47de22879cce5f5f",
+      "03_在研论文/AIHT2027/3.2_AgenticKVCache仿真器/复现/方案.sha256": "53c5210b1f753e230650da9a26b8e24d299625b263fe082803e7fa077286ebaf",
+      "03_在研论文/AIHT2027/3.2_AgenticKVCache仿真器/复现/核验.sha256": "72494a2172a3a776999a43e12597c3f60ea210b9a88a73ed65b2742666ec4f37",
+      "03_在研论文/AIHT2027/3.2_AgenticKVCache仿真器/复现/证据.csv": "12ad411e75385df09907cbfe70a40a669fff6e61740883e62af6effcc03a739e",
+      "03_在研论文/AIHT2027/补充07/K01/cache.json": "9c973fbb151f4e95a8b998960303c31955f7a787f8e0b078daef61788742ff78",
+      "03_在研论文/AIHT2027/补充07/K01/meta.json": "a4f92c6252a458197593a7472dd5aefd2094b0b002903e024077a215f6db4c65",
+      "03_在研论文/AIHT2027/补充07/K01/moe.json": "4f2f38e2449ea6a0540457880b4049b2bf806c96b3f1f81fb2ef80067e649376",
+      "03_在研论文/AIHT2027/补充07/base.py": "957ed5c9e7f2cef107369ea1afa58929c0e033b8daa76e49942f69e0f5d0c41d",
+      "03_在研论文/AIHT2027/补充07/cache.py": "6a2ef46a1574831b89e1f4889723b24c63f6a4e33731760733a0fd886ec6a1f0",
+      "03_在研论文/AIHT2027/补充07/check.py": "0a1094957325fde141db1978daa472a59a22d47de0db0d2225847db6351b1244",
+      "03_在研论文/AIHT2027/补充07/冻结.sha256": "300f9afe056d0a8e6ddec209512706fd82d7d08de8e5da5b2c5e3e671e4673d9",
+      "03_在研论文/AIHT2027/补充07/实验.csv": "19794ee32ae424a073ada2e0bcd05608933712c75346146636f09eaeea6bc927",
+      "03_在研论文/AIHT2027/补充07/方案.md": "435b00967455d82eab0f6f5de3cb76da0d3c9e8c150e79c9737622def82a434f",
+      "03_在研论文/AIHT2027/补充07/证据.csv": "f35ee88f8a7ce8aba3e6c6bcdb1fa2ea6cfa1c50da1c89f32a7c13e372a5cd10"
+    },
+    "3.3": {
+      "03_在研论文/AIHT2027/3.3_Diffusion模型计算资源优化/复现/前置/R04/results.json": "041b6772a951752f8fe6ef56dea817f1de1822e3720a46855947bd29ca6d482a",
+      "03_在研论文/AIHT2027/3.3_Diffusion模型计算资源优化/复现/前置/R04/run.py": "e9078da3401bc6997796a666a02a28d9b07f7527e8779014a2ad69348b27b7b0",
+      "03_在研论文/AIHT2027/3.3_Diffusion模型计算资源优化/复现/实验.csv": "25522a984b49250029d54e877026d1e59ff90d38925540e92422ad34adb42912",
+      "03_在研论文/AIHT2027/3.3_Diffusion模型计算资源优化/复现/实验/D01/meta.json": "5b9ce46460ae4b13159c18e5f60d3bc014edcc917555b9c191b1dd49baa7f4db",
+      "03_在研论文/AIHT2027/3.3_Diffusion模型计算资源优化/复现/实验/D01/result.json": "af20ba53c054c1e096fab298a2efc4591ce5f1523ee94e14376979738f85d9b1",
+      "03_在研论文/AIHT2027/3.3_Diffusion模型计算资源优化/复现/补充/F01.log": "aa2f35340e73d1df54f53e38ec0ef4c32b3586cc8b90bacbc469e6f5de0474d3",
+      "03_在研论文/AIHT2027/3.3_Diffusion模型计算资源优化/复现/补充/F01/cal.json": "aaa44d2529ef806332335bf593e5cefb09145a73b0c110d2c2c3471977a0cd80",
+      "03_在研论文/AIHT2027/3.3_Diffusion模型计算资源优化/复现/补充/F01/meta.json": "42f904f53c406640115eb0ed12622adbdeee437c7a291b7273b817912d4fd8bd",
+      "03_在研论文/AIHT2027/3.3_Diffusion模型计算资源优化/复现/补充/F01/test.json": "088be8a350412adb82944739938aa55bee3912740911642d6c16850018ee78b8",
+      "03_在研论文/AIHT2027/3.3_Diffusion模型计算资源优化/复现/补充/diffusion.py": "1785ae304da9f1692324b49f0cc39a9d0be6c73c9f88605643ee76302be4ecaa",
+      "03_在研论文/AIHT2027/3.3_Diffusion模型计算资源优化/复现/证据.csv": "08481d931f75b51aa563a682b4d5d1f4440dd647d31141e411b11ee302a69e21",
+      "03_在研论文/AIHT2027/补充07/base.py": "957ed5c9e7f2cef107369ea1afa58929c0e033b8daa76e49942f69e0f5d0c41d",
+      "03_在研论文/AIHT2027/补充07/check.py": "0a1094957325fde141db1978daa472a59a22d47de0db0d2225847db6351b1244",
+      "03_在研论文/AIHT2027/补充07/冻结.sha256": "300f9afe056d0a8e6ddec209512706fd82d7d08de8e5da5b2c5e3e671e4673d9",
+      "03_在研论文/AIHT2027/补充07/实验.csv": "19794ee32ae424a073ada2e0bcd05608933712c75346146636f09eaeea6bc927",
+      "03_在研论文/AIHT2027/补充07/方案.md": "435b00967455d82eab0f6f5de3cb76da0d3c9e8c150e79c9737622def82a434f",
+      "03_在研论文/AIHT2027/补充07/证据.csv": "f35ee88f8a7ce8aba3e6c6bcdb1fa2ea6cfa1c50da1c89f32a7c13e372a5cd10"
+    },
+    "3.5": {
+      "03_在研论文/AIHT2027/3.5_vLLMSimulator/复现/前置/R04/results.json": "f6c0ab7cf30464daaa40d029cf24a4565385b134556528863e28994d9297d918",
+      "03_在研论文/AIHT2027/3.5_vLLMSimulator/复现/前置/R04/run.py": "e822b173cead2d85e1da9c94d9b3b0a3afb70b7377fc98aac93ff8c56dfe878b",
+      "03_在研论文/AIHT2027/3.5_vLLMSimulator/复现/前置/R04/v.json": "356b231a65480a72d8c93284daf700db58965d7524fd481b962f3e3677d32c45",
+      "03_在研论文/AIHT2027/3.5_vLLMSimulator/复现/实验.csv": "e6436ac7c936322c73c89141fbc3fa993851e6f172cac388c648f3808b800abb",
+      "03_在研论文/AIHT2027/3.5_vLLMSimulator/复现/实验/D01/meta.json": "b6157a75a8c17db1af6da00e6993275e9c79a51be6606feebf78024f53d23566",
+      "03_在研论文/AIHT2027/3.5_vLLMSimulator/复现/实验/D01/result.json": "c7ff12e6c60b7ce27a251f366b8b752cf6756d46f7847b1da5323159b0e752e9",
+      "03_在研论文/AIHT2027/3.5_vLLMSimulator/复现/补充/B3501.log": "c67f87575ecd26dbd402d75fc6fc2ef8ba1393fb5fa0caf859c8bdece2dd068a",
+      "03_在研论文/AIHT2027/3.5_vLLMSimulator/复现/补充/B3501/meta.json": "9a64b06170c5a0c5220d02f25ca033949137acd1b2568a67369e4cebe994dc60",
+      "03_在研论文/AIHT2027/3.5_vLLMSimulator/复现/补充/B3501/raw.json": "d08cf36deb1c7fad3a9200aa17431585b5d0e50028897cfdb1e11cb74b76306f",
+      "03_在研论文/AIHT2027/3.5_vLLMSimulator/复现/补充/B3502.log": "88b607bc880d001fa0dcb8f15469e321baf95d0dca0e03d4009f8e5543aed1e2",
+      "03_在研论文/AIHT2027/3.5_vLLMSimulator/复现/补充/B3502/meta.json": "bd81a97b2289733a1f2138009b61ba4eff98400e42fff78378939dc72c562f6e",
+      "03_在研论文/AIHT2027/3.5_vLLMSimulator/复现/补充/B3502/raw.json": "ec028a8efe5a843c62c52a4dd6d0fb21b0b3c2b8d250314049bf3df4a4d89b90",
+      "03_在研论文/AIHT2027/3.5_vLLMSimulator/复现/补充/B3503.log": "25b5516f29d185e295cd6a24a2bd2c951f31aec06895665860791c9870bb467f",
+      "03_在研论文/AIHT2027/3.5_vLLMSimulator/复现/补充/B3503/meta.json": "0d3a248d82ef0b86e5e46ef36fb6be7c01d71bd79e141ba7f3e3dd1cf53dd501",
+      "03_在研论文/AIHT2027/3.5_vLLMSimulator/复现/补充/B3503/raw.json": "24d88d78bd0780f8a72b927ee0dfe2725cb6bce367b144cb3f4e9712fad9266e",
+      "03_在研论文/AIHT2027/3.5_vLLMSimulator/复现/补充/timer.py": "5198d3f864d28869887563fd987a526f0518ce477701c07ec16041143e89d5cc",
+      "03_在研论文/AIHT2027/3.5_vLLMSimulator/复现/证据.csv": "91076f68fa7c7f6a8f3201dddfba0f0a9ab1bac90426e86f5728b37eb59d8c14",
+      "03_在研论文/AIHT2027/补充07/base.py": "957ed5c9e7f2cef107369ea1afa58929c0e033b8daa76e49942f69e0f5d0c41d",
+      "03_在研论文/AIHT2027/补充07/check.py": "0a1094957325fde141db1978daa472a59a22d47de0db0d2225847db6351b1244",
+      "03_在研论文/AIHT2027/补充07/冻结.sha256": "300f9afe056d0a8e6ddec209512706fd82d7d08de8e5da5b2c5e3e671e4673d9",
+      "03_在研论文/AIHT2027/补充07/实验.csv": "19794ee32ae424a073ada2e0bcd05608933712c75346146636f09eaeea6bc927",
+      "03_在研论文/AIHT2027/补充07/方案.md": "435b00967455d82eab0f6f5de3cb76da0d3c9e8c150e79c9737622def82a434f",
+      "03_在研论文/AIHT2027/补充07/证据.csv": "f35ee88f8a7ce8aba3e6c6bcdb1fa2ea6cfa1c50da1c89f32a7c13e372a5cd10"
+    },
+    "7.1": {
+      "03_在研论文/AIHT2027/7.1_LiteRT低比特量化与异构加速/复现/前置/R04/results.json": "aa9d7fa21840a37103b1fbcbf553ceb2a53e118160b998acdcc9c34bfc79fce5",
+      "03_在研论文/AIHT2027/7.1_LiteRT低比特量化与异构加速/复现/前置/R04/run.py": "7fd4f8639441a622872a366580f5b8f649695e217c7eb36246fabadf6b3acc83",
+      "03_在研论文/AIHT2027/7.1_LiteRT低比特量化与异构加速/复现/前置/R05/实验/D01/meta.json": "e1b133e94c4736da7faea4544103a191a5855b510e3fd52c753eb620243aa1f7",
+      "03_在研论文/AIHT2027/7.1_LiteRT低比特量化与异构加速/复现/前置/R05/实验/D01/result.json": "ec7011f68712c4a45d05ee83deda0f6ba9aef0e0832eedf62fcad9aeb0cc9381",
+      "03_在研论文/AIHT2027/7.1_LiteRT低比特量化与异构加速/复现/前置/R07/count.py": "d62d17598112213699ee341c8b04793d4040d8ee80016ba2564bdbe6faa62753",
+      "03_在研论文/AIHT2027/7.1_LiteRT低比特量化与异构加速/复现/前置/R07/cross.py": "77e73924060a55217c16d857e9b6d8916724a2f7e89ea85bd79ba44709fc030e",
+      "03_在研论文/AIHT2027/7.1_LiteRT低比特量化与异构加速/复现/前置/R07/冻结.sha256": "f1027ed0d75d17a9c223751635bdf084456797acbdcca818375e6419eb48bae6",
+      "03_在研论文/AIHT2027/7.1_LiteRT低比特量化与异构加速/复现/前置/R07/实验/T01/h405-1.npz": "5ec65ac0b0397dca4d8a8c7be26f879c0a71ae664cfd280f3d6e0e7687e1e57c",
+      "03_在研论文/AIHT2027/7.1_LiteRT低比特量化与异构加速/复现/前置/R07/实验/T01/h405-13.npz": "cae286078ecb59fd6acb98c6f1abe5b5881d28b33d3106c9195848466fe437ca",
+      "03_在研论文/AIHT2027/7.1_LiteRT低比特量化与异构加速/复现/前置/R07/实验/T01/h405-30.npz": "6a0b86095bba7b43238f9bab44f5ac73bc1f8df53f5b9500df89120922454c2e",
+      "03_在研论文/AIHT2027/7.1_LiteRT低比特量化与异构加速/复现/前置/R07/实验/T01/h710022-1.npz": "26a18b1cb7cbf0d41e6f94f058dc982e08cb66642458f71f410ecc1bdbcf4304",
+      "03_在研论文/AIHT2027/7.1_LiteRT低比特量化与异构加速/复现/前置/R07/实验/T01/h710042-1.npz": "530c160ed514778f383301ffec3b12ba8f567eea95f9e25102baa262da65a197",
+      "03_在研论文/AIHT2027/7.1_LiteRT低比特量化与异构加速/复现/前置/R07/实验/T01/h710051-1.npz": "77b33826ec8f099d583ce4598c146ecb7358d5730e00b0a130a6f3681544a74a",
+      "03_在研论文/AIHT2027/7.1_LiteRT低比特量化与异构加速/复现/前置/R07/实验/T01/h710056-1.npz": "530c58d956e35058c7ffcf2ce3e1060a1b326ba4ac0cdab5fca39f6eca3a8012",
+      "03_在研论文/AIHT2027/7.1_LiteRT低比特量化与异构加速/复现/前置/R07/实验/T01/h710056-13.npz": "9d6c1e5e4742bcd3438718afe071615e9aecde0a3295822277fbb6d206e35512",
+      "03_在研论文/AIHT2027/7.1_LiteRT低比特量化与异构加速/复现/前置/R07/实验/T01/h710056-30.npz": "7844844771e2f5dacd86630c2e40145896a1b7864e4c8b51cc8328e256d75766",
+      "03_在研论文/AIHT2027/7.1_LiteRT低比特量化与异构加速/复现/前置/R07/实验/T01/h710067-1.npz": "2f797d24cf40c2f636d0ebee163e23e7fef7e3c6cb16a8b9f77875da5c0fd106",
+      "03_在研论文/AIHT2027/7.1_LiteRT低比特量化与异构加速/复现/前置/R07/实验/T01/h710067-13.npz": "503bef688de323789c28e90b99d08c5b09ce68fd358e2ce74018111ac07b25c4",
+      "03_在研论文/AIHT2027/7.1_LiteRT低比特量化与异构加速/复现/前置/R07/实验/T01/h710067-30.npz": "71ef15df7696314e06f4e15ed26cacc02b0025ed4aab904d7cc7d7575301d481",
+      "03_在研论文/AIHT2027/7.1_LiteRT低比特量化与异构加速/复现/前置/R07/实验/T01/h710087-1.npz": "9a94e91b37f0b699626ae7ef9fb486e635048d2288e61b8fb3d7a99aee7edb21",
+      "03_在研论文/AIHT2027/7.1_LiteRT低比特量化与异构加速/复现/前置/R07/实验/T01/h710087-13.npz": "621fbbb48bdda9787b972d2809f8bb6fa8ad909065983a05f567d608d66d068e",
+      "03_在研论文/AIHT2027/7.1_LiteRT低比特量化与异构加速/复现/前置/R07/实验/T01/h710088-1.npz": "149c070a5040b524858f550c00a99d3a74cddb1a05905aae5a76e1e7ed9f2bf8",
+      "03_在研论文/AIHT2027/7.1_LiteRT低比特量化与异构加速/复现/前置/R07/实验/T01/h710088-13.npz": "b8f57add318ddf8f1e2744e02b2a233b4d66d945c7bc9359ea6f408106fb059e",
+      "03_在研论文/AIHT2027/7.1_LiteRT低比特量化与异构加速/复现/前置/R07/实验/T01/h710088-30.npz": "3bf88911af57bf24758f4bd867a7e2572e6fd6bca3b3f60be16a0a33509a2498",
+      "03_在研论文/AIHT2027/7.1_LiteRT低比特量化与异构加速/复现/前置/R07/实验/T01/h710090-1.npz": "e748e6057249d9d45f00e1927e751af7ca206b19ec38cee86365942e43f8254b",
+      "03_在研论文/AIHT2027/7.1_LiteRT低比特量化与异构加速/复现/前置/R07/实验/T01/h710095-1.npz": "bd36f4c4ff09bd72b26e4419f0bb9bf248c6736ee959fbbf3c2407192e8086eb",
+      "03_在研论文/AIHT2027/7.1_LiteRT低比特量化与异构加速/复现/前置/R07/实验/T01/h710095-13.npz": "d12bde7fd555bf6f47440bf491b869a6400754960d80c46ba17ceea897c1a94d",
+      "03_在研论文/AIHT2027/7.1_LiteRT低比特量化与异构加速/复现/前置/R07/实验/T01/h710100-1.npz": "a0ffb660d6da2db9c656adb6e3b76aa99a1f76b9bf868d0058513788e40bee56",
+      "03_在研论文/AIHT2027/7.1_LiteRT低比特量化与异构加速/复现/前置/R07/实验/T01/h710144-1.npz": "59e9f3346e72cb915d98423bf69354b16715687301e1fc3e203655ae38b45831",
+      "03_在研论文/AIHT2027/7.1_LiteRT低比特量化与异构加速/复现/前置/R07/实验/T01/ops.json": "80eb34c488f5a69d9666736592999e7985e368e68b00cdb9e1b70a3d235fb965",
+      "03_在研论文/AIHT2027/7.1_LiteRT低比特量化与异构加速/复现/前置/R07/实验/T01/raw.json": "650797db27519ab763d31bce6c949536d72fb6bc6c3e9c001eaa6bada69ad28b",
+      "03_在研论文/AIHT2027/7.1_LiteRT低比特量化与异构加速/复现/前置/R07/实验/T01/汇总.txt": "8b948d359eb256bd33bbb2f6f515ab7c99b20f4ea8cc43d5949f05ffdce700bd",
+      "03_在研论文/AIHT2027/7.1_LiteRT低比特量化与异构加速/复现/前置/R07/实验/T01/运行.txt": "f7e1861e022beab13a0f9033d01fd64a7908d838cd8f72422f77de08902a2ef9",
+      "03_在研论文/AIHT2027/7.1_LiteRT低比特量化与异构加速/复现/实验.csv": "953abb7e4c67d8722209b2e51dde1aa596a8ff5482a221582083ef7e72ac0198",
+      "03_在研论文/AIHT2027/7.1_LiteRT低比特量化与异构加速/复现/补充/T02.log": "d46ea5e3054b5ea645bcf053b27d586f0b4908b976e3b23c2df3edd0063b7604",
+      "03_在研论文/AIHT2027/7.1_LiteRT低比特量化与异构加速/复现/补充/T02/h710056-1.npz": "530c58d956e35058c7ffcf2ce3e1060a1b326ba4ac0cdab5fca39f6eca3a8012",
+      "03_在研论文/AIHT2027/7.1_LiteRT低比特量化与异构加速/复现/补充/T02/h710056-13.npz": "9d6c1e5e4742bcd3438718afe071615e9aecde0a3295822277fbb6d206e35512",
+      "03_在研论文/AIHT2027/7.1_LiteRT低比特量化与异构加速/复现/补充/T02/h710056-30.npz": "7844844771e2f5dacd86630c2e40145896a1b7864e4c8b51cc8328e256d75766",
+      "03_在研论文/AIHT2027/7.1_LiteRT低比特量化与异构加速/复现/补充/T02/h710067-1.npz": "2f797d24cf40c2f636d0ebee163e23e7fef7e3c6cb16a8b9f77875da5c0fd106",
+      "03_在研论文/AIHT2027/7.1_LiteRT低比特量化与异构加速/复现/补充/T02/h710067-13.npz": "503bef688de323789c28e90b99d08c5b09ce68fd358e2ce74018111ac07b25c4",
+      "03_在研论文/AIHT2027/7.1_LiteRT低比特量化与异构加速/复现/补充/T02/h710067-30.npz": "71ef15df7696314e06f4e15ed26cacc02b0025ed4aab904d7cc7d7575301d481",
+      "03_在研论文/AIHT2027/7.1_LiteRT低比特量化与异构加速/复现/补充/T02/h710088-1.npz": "149c070a5040b524858f550c00a99d3a74cddb1a05905aae5a76e1e7ed9f2bf8",
+      "03_在研论文/AIHT2027/7.1_LiteRT低比特量化与异构加速/复现/补充/T02/h710088-13.npz": "b8f57add318ddf8f1e2744e02b2a233b4d66d945c7bc9359ea6f408106fb059e",
+      "03_在研论文/AIHT2027/7.1_LiteRT低比特量化与异构加速/复现/补充/T02/h710088-30.npz": "3bf88911af57bf24758f4bd867a7e2572e6fd6bca3b3f60be16a0a33509a2498",
+      "03_在研论文/AIHT2027/7.1_LiteRT低比特量化与异构加速/复现/补充/T02/h720005-1.npz": "a155e592540b4e34a88b5a685b7423f0ef7c554aef535c026591a9cdbd64d6da",
+      "03_在研论文/AIHT2027/7.1_LiteRT低比特量化与异构加速/复现/补充/T02/h720005-13.npz": "4246aba6aa0a8d8c8ce16cfcf21d3500677fde7436b9a3243b00a74341d9ad36",
+      "03_在研论文/AIHT2027/7.1_LiteRT低比特量化与异构加速/复现/补充/T02/h720005-30.npz": "5e6599143b07d00b5547c47a935dd418e955a9ba73368776e28a6a8b5b0acc44",
+      "03_在研论文/AIHT2027/7.1_LiteRT低比特量化与异构加速/复现/补充/T02/h720018-13.npz": "f1fa6b3a5f59d8929f6100bf2b6f0ff5cc9af80f6e8b58453ee66a6ea434e7ee",
+      "03_在研论文/AIHT2027/7.1_LiteRT低比特量化与异构加速/复现/补充/T02/h720040-1.npz": "2b52e1cb7f962ef46550e84faf1191a7d449e15d879149b3043fe5f24bacfc76",
+      "03_在研论文/AIHT2027/7.1_LiteRT低比特量化与异构加速/复现/补充/T02/h720040-13.npz": "66e6372c197392fed9eadc78f52b74101b5a2d312e19bffdf7773deba3a4feb2",
+      "03_在研论文/AIHT2027/7.1_LiteRT低比特量化与异构加速/复现/补充/T02/h720040-30.npz": "9ada3b23732cc5211c5d57e51a5c862018850d3509e1ed27472973ea275cac9c",
+      "03_在研论文/AIHT2027/7.1_LiteRT低比特量化与异构加速/复现/补充/T02/h720065-1.npz": "f23caf292b6dbd41aeedbd23d7a0e188e17c84839076c5b5019b0d5b1ac226d7",
+      "03_在研论文/AIHT2027/7.1_LiteRT低比特量化与异构加速/复现/补充/T02/h720234-1.npz": "a2b91fe71a6c6ccedde54bb3fce578245cf6e947e5eb7712f1d3f46e4600efd2",
+      "03_在研论文/AIHT2027/7.1_LiteRT低比特量化与异构加速/复现/补充/T02/h720249-1.npz": "5bef816c62ba57350ecb994f3051992f57c7852b12eab6ade4eb9ab4880f1dec",
+      "03_在研论文/AIHT2027/7.1_LiteRT低比特量化与异构加速/复现/补充/T02/h720260-1.npz": "9c9a0d85b2cde5ac64627cd0fe48175d4ab8a0b947eb9090d8315b05063c75e1",
+      "03_在研论文/AIHT2027/7.1_LiteRT低比特量化与异构加速/复现/补充/T02/h720260-13.npz": "69b010d3795ef64e739d509ad6bc9bfc61089c4b06418f46a40190552bab8604",
+      "03_在研论文/AIHT2027/7.1_LiteRT低比特量化与异构加速/复现/补充/T02/h720260-30.npz": "09a7c38e77eee18595859d830a962affbdfd6a3c7a31dc5383e4a79f69ae12dc",
+      "03_在研论文/AIHT2027/7.1_LiteRT低比特量化与异构加速/复现/补充/T02/h720278-13.npz": "5595e72caa82d3391748c92effec2532527413e5b3962c63735661ae8bf0d635",
+      "03_在研论文/AIHT2027/7.1_LiteRT低比特量化与异构加速/复现/补充/T02/meta.json": "777685d248c0a5fd4ff3c081662d32a3aa7a9e1df318de1ee33517b50656f832",
+      "03_在研论文/AIHT2027/7.1_LiteRT低比特量化与异构加速/复现/补充/T02/ops.json": "1cd606627ebb010f0728a570c92e97751bc12a81c7f70b7b45b755769a19be71",
+      "03_在研论文/AIHT2027/7.1_LiteRT低比特量化与异构加速/复现/补充/T02/raw.json": "afffcabae216da82bfbb639a41b9dbd1e3c5221d0fa4328dfa6d950da396301e",
+      "03_在研论文/AIHT2027/7.1_LiteRT低比特量化与异构加速/复现/补充/lite.py": "d06ef01c657c96d5923bb8b9276fa5ac5e5ba7f7b61aa2ae87ea5b7d9a8544db",
+      "03_在研论文/AIHT2027/7.1_LiteRT低比特量化与异构加速/复现/证据.csv": "c7dce7853752e4bdcd6aff09b63b81294a62ad9084902f1211ba94c3d3ea759a",
+      "03_在研论文/AIHT2027/补充07/base.py": "957ed5c9e7f2cef107369ea1afa58929c0e033b8daa76e49942f69e0f5d0c41d",
+      "03_在研论文/AIHT2027/补充07/check.py": "0a1094957325fde141db1978daa472a59a22d47de0db0d2225847db6351b1244",
+      "03_在研论文/AIHT2027/补充07/冻结.sha256": "300f9afe056d0a8e6ddec209512706fd82d7d08de8e5da5b2c5e3e671e4673d9",
+      "03_在研论文/AIHT2027/补充07/实验.csv": "19794ee32ae424a073ada2e0bcd05608933712c75346146636f09eaeea6bc927",
+      "03_在研论文/AIHT2027/补充07/方案.md": "435b00967455d82eab0f6f5de3cb76da0d3c9e8c150e79c9737622def82a434f",
+      "03_在研论文/AIHT2027/补充07/证据.csv": "f35ee88f8a7ce8aba3e6c6bcdb1fa2ea6cfa1c50da1c89f32a7c13e372a5cd10"
+    },
+    "7.3": {
+      "03_在研论文/AIHT2027/7.3_端侧MoE专家流式推理/复现/前置/R04/results.json": "2d4908c7b8fd009cca0b16135447dfee42442ed6a9cbfa3b040e7d75ab0e83af",
+      "03_在研论文/AIHT2027/7.3_端侧MoE专家流式推理/复现/前置/R04/run.py": "d449edf5d2a6a4920dac2d90b2d9372346bf569b4011337f72c2e0e4cda664b4",
+      "03_在研论文/AIHT2027/7.3_端侧MoE专家流式推理/复现/实验.csv": "7d538631c9cf4c8bfbe26186066eb47c773d4fb0232fa7a85d3adc46de0d4db8",
+      "03_在研论文/AIHT2027/7.3_端侧MoE专家流式推理/复现/实验/D01/meta.json": "c43adfa10ef9caac27fb6699c3ddf9ceb3609edadca589a63f249199a6f8d2e3",
+      "03_在研论文/AIHT2027/7.3_端侧MoE专家流式推理/复现/实验/D01/result.json": "355f4ab0dd2800e80e308b75635d6419168f3ae10f83b1afcf05b59b0be0589c",
+      "03_在研论文/AIHT2027/7.3_端侧MoE专家流式推理/复现/证据.csv": "c121af8f2e0e080c630fa06be9f3a7a2e33d3bd24404d76984fe82d8b95b873b",
+      "03_在研论文/AIHT2027/补充07/K01/cache.json": "9c973fbb151f4e95a8b998960303c31955f7a787f8e0b078daef61788742ff78",
+      "03_在研论文/AIHT2027/补充07/K01/meta.json": "a4f92c6252a458197593a7472dd5aefd2094b0b002903e024077a215f6db4c65",
+      "03_在研论文/AIHT2027/补充07/K01/moe.json": "4f2f38e2449ea6a0540457880b4049b2bf806c96b3f1f81fb2ef80067e649376",
+      "03_在研论文/AIHT2027/补充07/base.py": "957ed5c9e7f2cef107369ea1afa58929c0e033b8daa76e49942f69e0f5d0c41d",
+      "03_在研论文/AIHT2027/补充07/cache.py": "6a2ef46a1574831b89e1f4889723b24c63f6a4e33731760733a0fd886ec6a1f0",
+      "03_在研论文/AIHT2027/补充07/check.py": "0a1094957325fde141db1978daa472a59a22d47de0db0d2225847db6351b1244",
+      "03_在研论文/AIHT2027/补充07/冻结.sha256": "300f9afe056d0a8e6ddec209512706fd82d7d08de8e5da5b2c5e3e671e4673d9",
+      "03_在研论文/AIHT2027/补充07/实验.csv": "19794ee32ae424a073ada2e0bcd05608933712c75346146636f09eaeea6bc927",
+      "03_在研论文/AIHT2027/补充07/方案.md": "435b00967455d82eab0f6f5de3cb76da0d3c9e8c150e79c9737622def82a434f",
+      "03_在研论文/AIHT2027/补充07/证据.csv": "f35ee88f8a7ce8aba3e6c6bcdb1fa2ea6cfa1c50da1c89f32a7c13e372a5cd10"
+    },
+    "A01": {
+      "03_在研论文/A_机器人仿真与策略学习/A01_成对干预与策略鲁棒性/复现/代码/核验.py": "2323d6bf214525559567b9953f5059880c1d37089584be94b31874d9cb6ea7ab",
+      "03_在研论文/A_机器人仿真与策略学习/A01_成对干预与策略鲁棒性/复现/冻结.sha256": "baa158fd21710c7a323ccfafb28afbb21909bb1b4e967c563bb146a8d7df640f",
+      "03_在研论文/A_机器人仿真与策略学习/A01_成对干预与策略鲁棒性/复现/前置/R04/实验/A01/结果.csv": "bcd634d7a0aa1ade74f9e3307f6dbdc1212ca0f7a87443c88f0cae6a73f7cc04",
+      "03_在研论文/A_机器人仿真与策略学习/A01_成对干预与策略鲁棒性/复现/实验.csv": "eb548c8d8f2c0dfc45fc5354818f2dd6388638aa6bfb3b55ccfc071d3e638a2b",
+      "03_在研论文/A_机器人仿真与策略学习/A01_成对干预与策略鲁棒性/复现/实验/Q01/日志.txt": "e2333001ffd2d8b76523492551e4c30cb4b442dc7518bec7bfab0b803517d736",
+      "03_在研论文/A_机器人仿真与策略学习/A01_成对干预与策略鲁棒性/复现/实验/Q01/核验.py": "2323d6bf214525559567b9953f5059880c1d37089584be94b31874d9cb6ea7ab",
+      "03_在研论文/A_机器人仿真与策略学习/A01_成对干预与策略鲁棒性/复现/实验/Q01/结果.csv": "e5c058e9f6feef5c9ffbb3edcfa11400767efbfb88689d334c284a7533946003",
+      "03_在研论文/A_机器人仿真与策略学习/A01_成对干预与策略鲁棒性/复现/实验/Q01/运行.json": "bca5a65e722973090cf8ef4063642d353052db604117ef18a55c12a2cf2262db",
+      "03_在研论文/A_机器人仿真与策略学习/A01_成对干预与策略鲁棒性/复现/审查/加权.csv": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "03_在研论文/A_机器人仿真与策略学习/A01_成对干预与策略鲁棒性/复现/审查/加权.log": "853c780cdeabebb3b0ab9086e0fc05cda14439d6c37430f4f9d471c15555a2bb",
+      "03_在研论文/A_机器人仿真与策略学习/A01_成对干预与策略鲁棒性/复现/审查/加权.py": "c5b2a7863c5b0edc15d19cf2bc916532160de81e67fdcd8ae73b21aed555c945",
+      "03_在研论文/A_机器人仿真与策略学习/A01_成对干预与策略鲁棒性/复现/审查/加权02.csv": "674e76d6075964f71e9369c691818f16c2b8f6c6d76a1e2a7019d2b5af73f951",
+      "03_在研论文/A_机器人仿真与策略学习/A01_成对干预与策略鲁棒性/复现/审查/加权02.log": "8205f5e902e69426290d15b38546908ae620c2442d9841734e3b5a1cc9908443",
+      "03_在研论文/A_机器人仿真与策略学习/A01_成对干预与策略鲁棒性/复现/审查/加权02.py": "4449b1c4ce4374f61153c80085be35c2150c74de3c26fce7aca9bd32ce7da6b1",
+      "03_在研论文/A_机器人仿真与策略学习/A01_成对干预与策略鲁棒性/复现/证据.csv": "af4604f2844f716e831cfff5f104797310e7201e3d89529c5d1e507b9d7f8385",
+      "03_在研论文/A_机器人仿真与策略学习/A03_异成本仿真与风险估计/复现/residue.py": "f22e06a7ed1ea7adffb9550bb9a8a49949c9182253e766d4cb4a1ad9896fd0bb",
+      "99_历史归档/评审记录/全项目Q02/理论/E02/A01.csv": "b87b2fa34d53ee6a19f7ac8c6dada1ec72b6f557ea5066238219b9ea614d4558",
+      "99_历史归档/评审记录/全项目Q02/理论/E02/A03.csv": "b5b118f2576c159d3795dcbd24e1dc16ff1979fdc9064992abaf449a913be2f6",
+      "99_历史归档/评审记录/全项目Q02/理论/冻结.sha256": "0bfa4c61ae1d0e6a18c9304da6cca63d619da053cf6ae8dc3a42fab9a2771ee2",
+      "99_历史归档/评审记录/全项目Q02/理论/分配.py": "841478259210bb34972a0ca93e88e1d91b15765089d48d5022b8af752189155b",
+      "99_历史归档/评审记录/全项目Q02/理论/实验.csv": "27e7d448318bff6e90b581f0a720a0d0b0693a17d162d23fb6c9f4c7d9263832",
+      "99_历史归档/评审记录/全项目Q02/理论/方案.md": "584593a99456ab0727def8b8bceed3c322988562ea433d047076132d26c5648a",
+      "99_历史归档/评审记录/全项目Q02/理论/证据.csv": "6050e08459ee8a8a6ed474811df6125d1883835b2621a731286907b35da739fc",
+      "99_历史归档/评审记录/全项目Q02/理论/重算.py": "3f9b6845ee7e0af84ce39d92bfc288f46ec776c7899ed63f9ec3ee14f422a440"
+    },
+    "A02": {
+      "03_在研论文/A_机器人仿真与策略学习/A02_特权监督与负迁移/复现/代码/核验.py": "fbb503c4756d56d8c7c6360f6af46d59e8921c419d5e04d8b491dd8d504f868a",
+      "03_在研论文/A_机器人仿真与策略学习/A02_特权监督与负迁移/复现/冻结.sha256": "8ed040bd169864fb5a7ed8b8faec1c558375a1246b3e522dc886e69443a7086f",
+      "03_在研论文/A_机器人仿真与策略学习/A02_特权监督与负迁移/复现/前置/R04/实验/A01/结果.csv": "4c99253d55be2a0dfde6d4fa006f549fd6cb20928a679442a50bcc0b2d9b07a3",
+      "03_在研论文/A_机器人仿真与策略学习/A02_特权监督与负迁移/复现/实验.csv": "47291e0dcca1198b4faab2a5771bc79fd114a598316207e1ea289ea34d23b330",
+      "03_在研论文/A_机器人仿真与策略学习/A02_特权监督与负迁移/复现/实验/Q01/日志.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "03_在研论文/A_机器人仿真与策略学习/A02_特权监督与负迁移/复现/实验/Q01/核验.py": "fbb503c4756d56d8c7c6360f6af46d59e8921c419d5e04d8b491dd8d504f868a",
+      "03_在研论文/A_机器人仿真与策略学习/A02_特权监督与负迁移/复现/实验/Q01/结果.csv": "482343f96c2fdde7540d5fd70d503d30055a7b9743a37cace73aab828f79d08d",
+      "03_在研论文/A_机器人仿真与策略学习/A02_特权监督与负迁移/复现/实验/Q01/运行.json": "5ff60409a83ac216910100782c887c352fca66879c144455af05aff8fe6ef6b1",
+      "03_在研论文/A_机器人仿真与策略学习/A02_特权监督与负迁移/复现/证据.csv": "aa01d1b280fc4bbf30a31da779816c90ea72692fe44c8b6af961b735bc590154",
+      "99_历史归档/评审记录/全项目Q02/理论/E01/A02.csv": "e65bda639bcbe01df4e928bf15d0947b6cac5d4d19ecf0d45e3c616df1d8145d",
+      "99_历史归档/评审记录/全项目Q02/理论/E01/A04.csv": "8a10b8f610694580e3fdd9f5205456d12fd58ef5a3070b16f3dde4b5d416c1cc",
+      "99_历史归档/评审记录/全项目Q02/理论/E01/A05.csv": "148c4cf411fc1580c0391d992def75a87ba954ccdc7c8cd72a65d258848d133b",
+      "99_历史归档/评审记录/全项目Q02/理论/E01/H01.csv": "6350884846785a1162f7ca74d58bc68765e6fcdf89819198c92ef3cc14e6d7e8",
+      "99_历史归档/评审记录/全项目Q02/理论/E01/H03.csv": "ec18a00b1e330f24aeab6613498c2860c9c7b0f964f7a88951896d64672a0784",
+      "99_历史归档/评审记录/全项目Q02/理论/冻结.sha256": "0bfa4c61ae1d0e6a18c9304da6cca63d619da053cf6ae8dc3a42fab9a2771ee2",
+      "99_历史归档/评审记录/全项目Q02/理论/实验.csv": "27e7d448318bff6e90b581f0a720a0d0b0693a17d162d23fb6c9f4c7d9263832",
+      "99_历史归档/评审记录/全项目Q02/理论/方案.md": "584593a99456ab0727def8b8bceed3c322988562ea433d047076132d26c5648a",
+      "99_历史归档/评审记录/全项目Q02/理论/证据.csv": "6050e08459ee8a8a6ed474811df6125d1883835b2621a731286907b35da739fc",
+      "99_历史归档/评审记录/全项目Q02/理论/边界.py": "60f11c624244d853ebfc4e6ed79d56aa7d63a536a507d6e02e7d98ed3b910a0d",
+      "99_历史归档/评审记录/全项目Q02/理论/重算.py": "3f9b6845ee7e0af84ce39d92bfc288f46ec776c7899ed63f9ec3ee14f422a440"
+    },
+    "A03": {
+      "03_在研论文/A_机器人仿真与策略学习/A01_成对干预与策略鲁棒性/复现/审查/加权02.py": "4449b1c4ce4374f61153c80085be35c2150c74de3c26fce7aca9bd32ce7da6b1",
+      "03_在研论文/A_机器人仿真与策略学习/A03_异成本仿真与风险估计/复现/residue.py": "f22e06a7ed1ea7adffb9550bb9a8a49949c9182253e766d4cb4a1ad9896fd0bb",
+      "03_在研论文/A_机器人仿真与策略学习/A03_异成本仿真与风险估计/复现/冻结.sha256": "93bcf0d0cd5142854f558c0ed91fb84c83a4c52fefe67c33927e8497f60dd1bf",
+      "03_在研论文/A_机器人仿真与策略学习/A03_异成本仿真与风险估计/复现/前置/R05/二阶枚举.py": "27d983a638d5bbc38deed625f6ed58afe754aa9b59eb86e99860133c463f4281",
+      "03_在研论文/A_机器人仿真与策略学习/A03_异成本仿真与风险估计/复现/前置/R05/代码/核验.py": "bffb579763c43c9934607d9de9f67b0692357b0b0bed594b44abdc7bba4e43da",
+      "03_在研论文/A_机器人仿真与策略学习/A03_异成本仿真与风险估计/复现/前置/R05/实验/Q01/结果.csv": "92d89514e5a2ddea295b699eef4d589a97849cf29e2fe8ebf94f25d85982b036",
+      "03_在研论文/A_机器人仿真与策略学习/A03_异成本仿真与风险估计/复现/前置/R05/实验/Q01/运行.json": "bc38585c827c441466cc9cddc5f2152b7c953899689d7150d004639b1f8bed22",
+      "03_在研论文/A_机器人仿真与策略学习/A03_异成本仿真与风险估计/复现/前置/R05/实验/二阶01/结果.csv": "9c73ad7ec2c67ef38b7801764e41583c8395df2d05fa84ee205261b8436f8f7e",
+      "03_在研论文/A_机器人仿真与策略学习/A03_异成本仿真与风险估计/复现/前置/R05/实验/二阶01/运行.json": "d21e95afb29cda551d6d695de00aec955861a69a1417d6ad1884d3d82a26f855",
+      "03_在研论文/A_机器人仿真与策略学习/A03_异成本仿真与风险估计/复现/前置/R07/修正项.sha256": "a2e6599ada5b048d3ffaa7e7a47a1814ae2ae20a239b319a6fb0420417fc48bd",
+      "03_在研论文/A_机器人仿真与策略学习/A03_异成本仿真与风险估计/复现/前置/R07/冻结.sha256": "c5f7efd7ea2ae3a11b984ed760d26f52d3d1c048d0d5edbbef3cec404891a4f3",
+      "03_在研论文/A_机器人仿真与策略学习/A03_异成本仿真与风险估计/复现/前置/R07/实验/L01/结果.csv": "cff288b2d0eeff77adaad7b1bafc75b913c7a9cc6b822bf06f158561a2e404c0",
+      "03_在研论文/A_机器人仿真与策略学习/A03_异成本仿真与风险估计/复现/前置/R07/实验/L01/运行.txt": "610e13a41b8a4526ea007df6964c3649f854b46af031274fea139565fe1978c6",
+      "03_在研论文/A_机器人仿真与策略学习/A03_异成本仿真与风险估计/复现/前置/R07/实验/L02/结果.csv": "693d1e87d464acdd702a8fd71c3648de7bc7eb7036567d9c031c2df86daffed2",
+      "03_在研论文/A_机器人仿真与策略学习/A03_异成本仿真与风险估计/复现/前置/R07/实验/L02/运行.txt": "8729e93c9051eb2b26024f09418c4cb1301755e622ff5cff0c83f1937810b923",
+      "03_在研论文/A_机器人仿真与策略学习/A03_异成本仿真与风险估计/复现/前置/R07/审查/L03/结果.csv": "74558e2962db8e61e0c28c181b455bb66aa9d286e38fd8cdc7e6650bd35f01bf",
+      "03_在研论文/A_机器人仿真与策略学习/A03_异成本仿真与风险估计/复现/前置/R07/审查/L03/运行.txt": "d95a154000c92c02e322031ff517217aa6067b6f39249d495dc81ce50f5f62af",
+      "03_在研论文/A_机器人仿真与策略学习/A03_异成本仿真与风险估计/复现/前置/R07/审查/唯一.sha256": "668bf6aa22edc41cddf4d41ba9ee135d67c025eb0feab89f22d3e0cc5bbb20f9",
+      "03_在研论文/A_机器人仿真与策略学习/A03_异成本仿真与风险估计/复现/实验.csv": "9231b5b7cfd6108120ec76761832fd8c46267c4b962154164f5528a7bbb77bda",
+      "03_在研论文/A_机器人仿真与策略学习/A03_异成本仿真与风险估计/复现/实验/L04/residue.py": "f22e06a7ed1ea7adffb9550bb9a8a49949c9182253e766d4cb4a1ad9896fd0bb",
+      "03_在研论文/A_机器人仿真与策略学习/A03_异成本仿真与风险估计/复现/实验/L04/stderr.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "03_在研论文/A_机器人仿真与策略学习/A03_异成本仿真与风险估计/复现/实验/L04/冻结.sha256": "93bcf0d0cd5142854f558c0ed91fb84c83a4c52fefe67c33927e8497f60dd1bf",
+      "03_在研论文/A_机器人仿真与策略学习/A03_异成本仿真与风险估计/复现/实验/L04/结果.csv": "542009cf8b178b61a02f49a33cc07a1962629f2f637238d8037819ae7df1aaf0",
+      "03_在研论文/A_机器人仿真与策略学习/A03_异成本仿真与风险估计/复现/实验/L04/运行.txt": "723726d7de00f7b156f3ca6dfa0b6b7e2c587add727936c0348ad5aa44a8d0b6",
+      "03_在研论文/A_机器人仿真与策略学习/A03_异成本仿真与风险估计/复现/证据.csv": "ef0190dd622f4f068f0f5451e0aa009a7111451679beabc77405d59ca6a60746",
+      "03_在研论文/A_机器人仿真与策略学习/A03_异成本仿真与风险估计/复现/送审.sha256": "e647db63bb25504fe64d9343a7f8e9a7aa61927094e3609c8fba84bf86a079ce",
+      "99_历史归档/评审记录/全项目Q02/理论/E02/A01.csv": "b87b2fa34d53ee6a19f7ac8c6dada1ec72b6f557ea5066238219b9ea614d4558",
+      "99_历史归档/评审记录/全项目Q02/理论/E02/A03.csv": "b5b118f2576c159d3795dcbd24e1dc16ff1979fdc9064992abaf449a913be2f6",
+      "99_历史归档/评审记录/全项目Q02/理论/冻结.sha256": "0bfa4c61ae1d0e6a18c9304da6cca63d619da053cf6ae8dc3a42fab9a2771ee2",
+      "99_历史归档/评审记录/全项目Q02/理论/分配.py": "841478259210bb34972a0ca93e88e1d91b15765089d48d5022b8af752189155b",
+      "99_历史归档/评审记录/全项目Q02/理论/实验.csv": "27e7d448318bff6e90b581f0a720a0d0b0693a17d162d23fb6c9f4c7d9263832",
+      "99_历史归档/评审记录/全项目Q02/理论/方案.md": "584593a99456ab0727def8b8bceed3c322988562ea433d047076132d26c5648a",
+      "99_历史归档/评审记录/全项目Q02/理论/证据.csv": "6050e08459ee8a8a6ed474811df6125d1883835b2621a731286907b35da739fc",
+      "99_历史归档/评审记录/全项目Q02/理论/重算.py": "3f9b6845ee7e0af84ce39d92bfc288f46ec776c7899ed63f9ec3ee14f422a440"
+    },
+    "A04": {
+      "03_在研论文/A_机器人仿真与策略学习/A04_接触候选与最优臂识别/复现/代码/核验.py": "4d60563fdfc42ef1958067674e44c0ba3a156ffc1194b8c15804ca5c32c9b222",
+      "03_在研论文/A_机器人仿真与策略学习/A04_接触候选与最优臂识别/复现/冻结.sha256": "b8070cf9b0223cc588094667e605750c42ac73ee9a54ce02ad7ab6901db41417",
+      "03_在研论文/A_机器人仿真与策略学习/A04_接触候选与最优臂识别/复现/实验.csv": "22eac5b159f79bad1d3847db4b1231eb87492c4fbbe873ae59be9c4f6ac6136b",
+      "03_在研论文/A_机器人仿真与策略学习/A04_接触候选与最优臂识别/复现/实验/Q01/日志.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "03_在研论文/A_机器人仿真与策略学习/A04_接触候选与最优臂识别/复现/实验/Q01/核验.py": "4d60563fdfc42ef1958067674e44c0ba3a156ffc1194b8c15804ca5c32c9b222",
+      "03_在研论文/A_机器人仿真与策略学习/A04_接触候选与最优臂识别/复现/实验/Q01/结果.csv": "370831f66b6238227702ee8fe4f95d733dd7c8b2c4a203a27f00566f80042428",
+      "03_在研论文/A_机器人仿真与策略学习/A04_接触候选与最优臂识别/复现/实验/Q01/运行.json": "b9d9fb031be3f1d610a35e81a3430a909c0ac358f1cd7dec547676c4f8efbf5f",
+      "03_在研论文/A_机器人仿真与策略学习/A04_接触候选与最优臂识别/复现/证据.csv": "bd1ef7dac6d2918446225bc4dc920a6ba97212ac3a3b1a5f7202ef32cee1a186",
+      "99_历史归档/评审记录/全项目Q02/理论/E01/A02.csv": "e65bda639bcbe01df4e928bf15d0947b6cac5d4d19ecf0d45e3c616df1d8145d",
+      "99_历史归档/评审记录/全项目Q02/理论/E01/A04.csv": "8a10b8f610694580e3fdd9f5205456d12fd58ef5a3070b16f3dde4b5d416c1cc",
+      "99_历史归档/评审记录/全项目Q02/理论/E01/A05.csv": "148c4cf411fc1580c0391d992def75a87ba954ccdc7c8cd72a65d258848d133b",
+      "99_历史归档/评审记录/全项目Q02/理论/E01/H01.csv": "6350884846785a1162f7ca74d58bc68765e6fcdf89819198c92ef3cc14e6d7e8",
+      "99_历史归档/评审记录/全项目Q02/理论/E01/H03.csv": "ec18a00b1e330f24aeab6613498c2860c9c7b0f964f7a88951896d64672a0784",
+      "99_历史归档/评审记录/全项目Q02/理论/冻结.sha256": "0bfa4c61ae1d0e6a18c9304da6cca63d619da053cf6ae8dc3a42fab9a2771ee2",
+      "99_历史归档/评审记录/全项目Q02/理论/实验.csv": "27e7d448318bff6e90b581f0a720a0d0b0693a17d162d23fb6c9f4c7d9263832",
+      "99_历史归档/评审记录/全项目Q02/理论/方案.md": "584593a99456ab0727def8b8bceed3c322988562ea433d047076132d26c5648a",
+      "99_历史归档/评审记录/全项目Q02/理论/证据.csv": "6050e08459ee8a8a6ed474811df6125d1883835b2621a731286907b35da739fc",
+      "99_历史归档/评审记录/全项目Q02/理论/边界.py": "60f11c624244d853ebfc4e6ed79d56aa7d63a536a507d6e02e7d98ed3b910a0d",
+      "99_历史归档/评审记录/全项目Q02/理论/重算.py": "3f9b6845ee7e0af84ce39d92bfc288f46ec776c7899ed63f9ec3ee14f422a440"
+    },
+    "A05": {
+      "03_在研论文/A_机器人仿真与策略学习/A05_仿真判定与选择性风险/复现/代码/核验.py": "3f1358d8a4afd1d7c700e80a6a6c9d854f19c5cb49c1f5ce0bda17a7d49a9495",
+      "03_在研论文/A_机器人仿真与策略学习/A05_仿真判定与选择性风险/复现/冻结.sha256": "4e51426380d05c8c3a5724e8fae6e67033e9f9927874781dd3aecd861c23528a",
+      "03_在研论文/A_机器人仿真与策略学习/A05_仿真判定与选择性风险/复现/实验.csv": "caa5ac933f9272a0c9c1b74d7242c0ac702f469f9743db6dfda803adb1379d08",
+      "03_在研论文/A_机器人仿真与策略学习/A05_仿真判定与选择性风险/复现/实验/Q01/日志.txt": "bf62da310e7dadcd0ded0003cbb02396c2e34cf5a0453a964cabe1fdcbf0e616",
+      "03_在研论文/A_机器人仿真与策略学习/A05_仿真判定与选择性风险/复现/实验/Q01/核验.py": "3f1358d8a4afd1d7c700e80a6a6c9d854f19c5cb49c1f5ce0bda17a7d49a9495",
+      "03_在研论文/A_机器人仿真与策略学习/A05_仿真判定与选择性风险/复现/实验/Q01/结果.csv": "04665b524656eceaaabb11f996786f1e43402b9402590d0f664f7e4b0e4eff63",
+      "03_在研论文/A_机器人仿真与策略学习/A05_仿真判定与选择性风险/复现/实验/Q01/运行.json": "20a35c779e780c4a5d6adb2e28496b537f80c71e4fed2efbd7c03ff58859201a",
+      "03_在研论文/A_机器人仿真与策略学习/A05_仿真判定与选择性风险/复现/审查/费率.csv": "a0a095a78a2531f7c625898ac6ce57004f6e2c53e1fbccfec23f93b53b3656c0",
+      "03_在研论文/A_机器人仿真与策略学习/A05_仿真判定与选择性风险/复现/审查/费率.log": "247d4b8aef2ee79e63e29337db79d25587d60797542de91ad1e2a7953546835b",
+      "03_在研论文/A_机器人仿真与策略学习/A05_仿真判定与选择性风险/复现/审查/费率.py": "c332702c0029419212fbf44b338178ab03fb96da2efc082f34fd516b67c007bf",
+      "03_在研论文/A_机器人仿真与策略学习/A05_仿真判定与选择性风险/复现/审查/边界/B01/日志.txt": "205e6badabc1d2c65248151333264451f25b5f650133a337c4af70e7c9c87dda",
+      "03_在研论文/A_机器人仿真与策略学习/A05_仿真判定与选择性风险/复现/审查/边界/B01/结果.csv": "a1ff6cde3ff823e96c2223e2d9add084ecaceb43b4cad8d8e309966edcfaf43a",
+      "03_在研论文/A_机器人仿真与策略学习/A05_仿真判定与选择性风险/复现/审查/边界/回归.py": "65fe826a970867c4c159ca0459bdacc2d631c2a56b23afcec12d4a6f1396c9f1",
+      "03_在研论文/A_机器人仿真与策略学习/A05_仿真判定与选择性风险/复现/审查/边界/方案.sha256": "787e021ad86dc02beed9db65a971de62795ff3917a2c6e2de81303e0b59a30b7",
+      "03_在研论文/A_机器人仿真与策略学习/A05_仿真判定与选择性风险/复现/审查/边界/核验.sha256": "74909118b393d98c0e9c439ede766862ed05c29ea24c482b87f7a94c4a2eb9c7",
+      "03_在研论文/A_机器人仿真与策略学习/A05_仿真判定与选择性风险/复现/补充/E05.log": "fcfcff97cc11accd5f464169cae64deb3416e30e2bdfbbb59ba6fe21aa587e00",
+      "03_在研论文/A_机器人仿真与策略学习/A05_仿真判定与选择性风险/复现/补充/E05/A05.csv": "1d04cba688c52005557c9a0733f84960b4d8030257d00df53df0902dd9e71dec",
+      "03_在研论文/A_机器人仿真与策略学习/A05_仿真判定与选择性风险/复现/补充/相关.py": "c7b6b8b9d886bf30b2b305c1411b324daddab5203337eff843cca9c2dc3144fc",
+      "03_在研论文/A_机器人仿真与策略学习/A05_仿真判定与选择性风险/复现/证据.csv": "4cdaa67ed8899ca8d67079026918b0dbb27b62f83b33b3adaa3b630baac93879",
+      "99_历史归档/评审记录/全项目Q02/理论/E01/A02.csv": "e65bda639bcbe01df4e928bf15d0947b6cac5d4d19ecf0d45e3c616df1d8145d",
+      "99_历史归档/评审记录/全项目Q02/理论/E01/A04.csv": "8a10b8f610694580e3fdd9f5205456d12fd58ef5a3070b16f3dde4b5d416c1cc",
+      "99_历史归档/评审记录/全项目Q02/理论/E01/A05.csv": "148c4cf411fc1580c0391d992def75a87ba954ccdc7c8cd72a65d258848d133b",
+      "99_历史归档/评审记录/全项目Q02/理论/E01/H01.csv": "6350884846785a1162f7ca74d58bc68765e6fcdf89819198c92ef3cc14e6d7e8",
+      "99_历史归档/评审记录/全项目Q02/理论/E01/H03.csv": "ec18a00b1e330f24aeab6613498c2860c9c7b0f964f7a88951896d64672a0784",
+      "99_历史归档/评审记录/全项目Q02/理论/冻结.sha256": "0bfa4c61ae1d0e6a18c9304da6cca63d619da053cf6ae8dc3a42fab9a2771ee2",
+      "99_历史归档/评审记录/全项目Q02/理论/实验.csv": "27e7d448318bff6e90b581f0a720a0d0b0693a17d162d23fb6c9f4c7d9263832",
+      "99_历史归档/评审记录/全项目Q02/理论/方案.md": "584593a99456ab0727def8b8bceed3c322988562ea433d047076132d26c5648a",
+      "99_历史归档/评审记录/全项目Q02/理论/证据.csv": "6050e08459ee8a8a6ed474811df6125d1883835b2621a731286907b35da739fc",
+      "99_历史归档/评审记录/全项目Q02/理论/边界.py": "60f11c624244d853ebfc4e6ed79d56aa7d63a536a507d6e02e7d98ed3b910a0d",
+      "99_历史归档/评审记录/全项目Q02/理论/重算.py": "3f9b6845ee7e0af84ce39d92bfc288f46ec776c7899ed63f9ec3ee14f422a440"
+    },
+    "H01": {
+      "03_在研论文/H_GUI智能体/H01_预算反馈与策略退化/复现/前置/R02/实验/B01/结果.csv": "d553b59555b603fc1f60b3648e8ca9cf252ffe26b88c547bcf9e5d71256f0dfa",
+      "03_在研论文/H_GUI智能体/H01_预算反馈与策略退化/复现/前置/R02/实验/B02/运行.txt": "8443427133cb3db20a518f304e61728c41404a3eef27c11c05082735692b9c5f",
+      "03_在研论文/H_GUI智能体/H01_预算反馈与策略退化/复现/前置/R02/实验/B03/结果.csv": "da6682d2e226add6f196d99cb5e39a5d4340a1f0c31a0d83bd91366a869850f4",
+      "03_在研论文/H_GUI智能体/H01_预算反馈与策略退化/复现/原子.py": "5ccc06453368b3c1ea99b0631139abda582065eb5e6c31713f370706ebb9dac1",
+      "03_在研论文/H_GUI智能体/H01_预算反馈与策略退化/复现/双轮.py": "33b6e3fc5df4414b67cf3dc620c71e7660c39bf0a4fe7636fdff35249916b172",
+      "03_在研论文/H_GUI智能体/H01_预算反馈与策略退化/复现/多轮.py": "ebb87ca2008c627d7a010dafcd9f3b6a864175d1300fe28efc960c58df9c39c7",
+      "03_在研论文/H_GUI智能体/H01_预算反馈与策略退化/复现/实验.csv": "f905a84898d8c7ee9e6ffc2558bcf719eb37bbf9fe07f5cb8372f699caaf67b3",
+      "03_在研论文/H_GUI智能体/H01_预算反馈与策略退化/复现/实验/D01/日志.txt": "04035927b07d1a47b147375a204e71b0ee108b9ee84d6111bd91f72afab74635",
+      "03_在研论文/H_GUI智能体/H01_预算反馈与策略退化/复现/实验/D01/结果.csv": "6e547342d138e597b5fbd7a5267f0f7e7b67c0bf1ef2c768a26d5afec194c498",
+      "03_在研论文/H_GUI智能体/H01_预算反馈与策略退化/复现/实验/D01/网格.cpp": "4df865d545aab4b060c2dd090ae7f0284d0f0a1094677da76f39459410a17c76",
+      "03_在研论文/H_GUI智能体/H01_预算反馈与策略退化/复现/实验/D01/记录.json": "1c388d57cd17ba3a2bbd8260bd0392b3fcbfb4bfdc05d2b3f6e3796fda2b18fe",
+      "03_在研论文/H_GUI智能体/H01_预算反馈与策略退化/复现/实验/D02/原子.py": "5ccc06453368b3c1ea99b0631139abda582065eb5e6c31713f370706ebb9dac1",
+      "03_在研论文/H_GUI智能体/H01_预算反馈与策略退化/复现/实验/D02/双轮.py": "33b6e3fc5df4414b67cf3dc620c71e7660c39bf0a4fe7636fdff35249916b172",
+      "03_在研论文/H_GUI智能体/H01_预算反馈与策略退化/复现/实验/D02/日志.txt": "4c6d1e287cd0fe7ca591a5f9828cc2f2dabc4625144e789e6fbc782e3afdd49b",
+      "03_在研论文/H_GUI智能体/H01_预算反馈与策略退化/复现/实验/D02/结果.csv": "ae67bc72242199645faa8cbe063dfe759704e16f01cc2c760f7b3c0dc052c0c2",
+      "03_在研论文/H_GUI智能体/H01_预算反馈与策略退化/复现/实验/D02/记录.json": "379a73e06f04f5aa9a0b6ae5db690628bd3e2a248b96a06dd3db4c964a14cd04",
+      "03_在研论文/H_GUI智能体/H01_预算反馈与策略退化/复现/实验/D03/原子.py": "5ccc06453368b3c1ea99b0631139abda582065eb5e6c31713f370706ebb9dac1",
+      "03_在研论文/H_GUI智能体/H01_预算反馈与策略退化/复现/实验/D03/多轮.py": "ebb87ca2008c627d7a010dafcd9f3b6a864175d1300fe28efc960c58df9c39c7",
+      "03_在研论文/H_GUI智能体/H01_预算反馈与策略退化/复现/实验/D03/日志.txt": "79c02ee4200c1c6cd80ca6fa147c983f0bc2b0520a43443b4325999749ca7e89",
+      "03_在研论文/H_GUI智能体/H01_预算反馈与策略退化/复现/实验/D03/结果.csv": "41e62266fe8715bfddd5907a8d88582b6365d4a37991796dabde8d73eda446d4",
+      "03_在研论文/H_GUI智能体/H01_预算反馈与策略退化/复现/实验/D03/记录.json": "6ee667a9a5bae66499e224fd74a0069e26bb4c75a3151a408c98750ec0391789",
+      "03_在研论文/H_GUI智能体/H01_预算反馈与策略退化/复现/实验/D04/原子.py": "5ccc06453368b3c1ea99b0631139abda582065eb5e6c31713f370706ebb9dac1",
+      "03_在研论文/H_GUI智能体/H01_预算反馈与策略退化/复现/实验/D04/日志.txt": "3478a35765f8ddd176e481832399fee8614caf4002667f2bd5a2a227060e3f02",
+      "03_在研论文/H_GUI智能体/H01_预算反馈与策略退化/复现/实验/D04/结果.csv": "43286e9a1c15a74ba86715926e6d1b92e2e27f111e1e8b63cb5a5a6266a0ee25",
+      "03_在研论文/H_GUI智能体/H01_预算反馈与策略退化/复现/实验/D04/记录.json": "1f11c1e7188db494d5a32ac0e2c5693aa04e60d3babb0c574e248f164cee001b",
+      "03_在研论文/H_GUI智能体/H01_预算反馈与策略退化/复现/实验/D04/许可对照.py": "627e689f99e8b5c37f6ca4110bfbd8c2b012f79af770c7abc3cc144f8822c657",
+      "03_在研论文/H_GUI智能体/H01_预算反馈与策略退化/复现/网格.cpp": "4df865d545aab4b060c2dd090ae7f0284d0f0a1094677da76f39459410a17c76",
+      "03_在研论文/H_GUI智能体/H01_预算反馈与策略退化/复现/许可对照.py": "627e689f99e8b5c37f6ca4110bfbd8c2b012f79af770c7abc3cc144f8822c657",
+      "03_在研论文/H_GUI智能体/H01_预算反馈与策略退化/复现/证据.csv": "be8f04d6ea737a794b4232b5f74f0e9e4f6423b2a8fcaed48f22982910661485",
+      "03_在研论文/H_GUI智能体/H01_预算反馈与策略退化/复现/运行.py": "8e8259c2a70e0e0cc002a8b18b11ff8b40539a55a990f3d05a3f6ad057b56eb7",
+      "03_在研论文/H_GUI智能体/H01_预算反馈与策略退化/复现/预案.sha256": "ff46e0cba87757ea6e27d8ea29f3778a92829ee722edad584f55092d2fbec49e",
+      "99_历史归档/评审记录/全项目Q02/理论/E01/A02.csv": "e65bda639bcbe01df4e928bf15d0947b6cac5d4d19ecf0d45e3c616df1d8145d",
+      "99_历史归档/评审记录/全项目Q02/理论/E01/A04.csv": "8a10b8f610694580e3fdd9f5205456d12fd58ef5a3070b16f3dde4b5d416c1cc",
+      "99_历史归档/评审记录/全项目Q02/理论/E01/A05.csv": "148c4cf411fc1580c0391d992def75a87ba954ccdc7c8cd72a65d258848d133b",
+      "99_历史归档/评审记录/全项目Q02/理论/E01/H01.csv": "6350884846785a1162f7ca74d58bc68765e6fcdf89819198c92ef3cc14e6d7e8",
+      "99_历史归档/评审记录/全项目Q02/理论/E01/H03.csv": "ec18a00b1e330f24aeab6613498c2860c9c7b0f964f7a88951896d64672a0784",
+      "99_历史归档/评审记录/全项目Q02/理论/冻结.sha256": "0bfa4c61ae1d0e6a18c9304da6cca63d619da053cf6ae8dc3a42fab9a2771ee2",
+      "99_历史归档/评审记录/全项目Q02/理论/实验.csv": "27e7d448318bff6e90b581f0a720a0d0b0693a17d162d23fb6c9f4c7d9263832",
+      "99_历史归档/评审记录/全项目Q02/理论/方案.md": "584593a99456ab0727def8b8bceed3c322988562ea433d047076132d26c5648a",
+      "99_历史归档/评审记录/全项目Q02/理论/证据.csv": "6050e08459ee8a8a6ed474811df6125d1883835b2621a731286907b35da739fc",
+      "99_历史归档/评审记录/全项目Q02/理论/边界.py": "60f11c624244d853ebfc4e6ed79d56aa7d63a536a507d6e02e7d98ed3b910a0d",
+      "99_历史归档/评审记录/全项目Q02/理论/重算.py": "3f9b6845ee7e0af84ce39d92bfc288f46ec776c7899ed63f9ec3ee14f422a440"
+    },
+    "H02": {
+      "03_在研论文/H_GUI智能体/H02_剩余步数与动作排序/复现/冻结.sha256": "b1e6acbe66ab84953873c6dc2b7cbc86396c033a5c32007493bbc0a6f9fead7f",
+      "03_在研论文/H_GUI智能体/H02_剩余步数与动作排序/复现/分布.py": "cb4b77d1706ddd0ea606f627eff312230b72262e064fd01730d12acf6d76d24f",
+      "03_在研论文/H_GUI智能体/H02_剩余步数与动作排序/复现/前置/R04/复算01.txt": "8fb06b79bbf31acbbb0c9f0d077cfb4240a68a055c9903a8642cd9c80d33b345",
+      "03_在研论文/H_GUI智能体/H02_剩余步数与动作排序/复现/前置/R04/实验/G01/日志.txt": "e41c47e12f28349c77511360b71f5408aad3d734519f895da11915224d8b0a7a",
+      "03_在研论文/H_GUI智能体/H02_剩余步数与动作排序/复现/前置/R04/实验/G01/结果.csv": "fa1e68f3d25792ebcf9b4eeec2c6fbc51a72d146737bbcb24e630e89453c825e",
+      "03_在研论文/H_GUI智能体/H02_剩余步数与动作排序/复现/前置/R04/实验/G02/结果.csv": "fe1a8b9b2c047c18836a742e09b55a2da8477ae73e2f4138a59704ca4113ffb6",
+      "03_在研论文/H_GUI智能体/H02_剩余步数与动作排序/复现/前置/R04/实验/G03/结果.csv": "20c9008a7987997b94a0d63bffda49f16bded18442cc158c942d3a36525ac3a3",
+      "03_在研论文/H_GUI智能体/H02_剩余步数与动作排序/复现/前置/R04/实验/G04/结果.csv": "f3e436e021c6cc8679a3a6a44cc3f09ec8b10d2398283f27aab687945ee2d338",
+      "03_在研论文/H_GUI智能体/H02_剩余步数与动作排序/复现/前置/R04/实验/G05/结果.csv": "0de30217e3e61c077d4648229f7ca238e0e31a0484cd3acfa8bb0e12754566e6",
+      "03_在研论文/H_GUI智能体/H02_剩余步数与动作排序/复现/前置/R04/审查/E01/结果.csv": "5581c60d5c9d7076d15a6fbbf38f9d665ecd53dd238443f7ebd659a63d9c4ca5",
+      "03_在研论文/H_GUI智能体/H02_剩余步数与动作排序/复现/前置/R04/审查/端点.csv": "b3660b72f87de8cf0eb9c9cffbb4486436df13d13ca4ee404ca599548aee0daa",
+      "03_在研论文/H_GUI智能体/H02_剩余步数与动作排序/复现/回溯.py": "111febde4ba2bb127eb77c8d679e4101516f987db9013ba736c94f36ea30fa91",
+      "03_在研论文/H_GUI智能体/H02_剩余步数与动作排序/复现/回读.py": "5272c20cff496ed51281aaf3ec1b692da894b58c385fc950cc7c8252915c8489",
+      "03_在研论文/H_GUI智能体/H02_剩余步数与动作排序/复现/复算.py": "93ee5c95885888825f557df246d49075d5a465abde413153f3a8ad7014463175",
+      "03_在研论文/H_GUI智能体/H02_剩余步数与动作排序/复现/复跑.txt": "bde6c1b433561de8af2fd0d8b9b45d4467d0251a23d8e0dd6c033b61f5a4e5da",
+      "03_在研论文/H_GUI智能体/H02_剩余步数与动作排序/复现/实验.csv": "2158686830b53bd5071f22fc91b304460a1e999516a5d3790e0cb1b99ce5c096",
+      "03_在研论文/H_GUI智能体/H02_剩余步数与动作排序/复现/实验/G06/分布.py": "cb4b77d1706ddd0ea606f627eff312230b72262e064fd01730d12acf6d76d24f",
+      "03_在研论文/H_GUI智能体/H02_剩余步数与动作排序/复现/实验/G06/日志.txt": "a262652cc10798f34af1bf2974b5f2bdd7862f5603dc6a3f126b5dd88d5ce0a2",
+      "03_在研论文/H_GUI智能体/H02_剩余步数与动作排序/复现/实验/G06/结果.csv": "bc1f77df17ddf6e9d1748b18d5e76efad73fc2d173558aa3e48f160f38bf915f",
+      "03_在研论文/H_GUI智能体/H02_剩余步数与动作排序/复现/实验/G06/记录.json": "2353269d92284c1d1336a8101998fdb2c9bcac9d5203a68add7b0edbfdd6b2eb",
+      "03_在研论文/H_GUI智能体/H02_剩余步数与动作排序/复现/实验/G06R/回读.py": "5272c20cff496ed51281aaf3ec1b692da894b58c385fc950cc7c8252915c8489",
+      "03_在研论文/H_GUI智能体/H02_剩余步数与动作排序/复现/实验/G06R/日志.txt": "45dfe750493eb63086d5275b8f789699ab3f70f4bcbb28ef8d4d3eb5c06dd9f9",
+      "03_在研论文/H_GUI智能体/H02_剩余步数与动作排序/复现/实验/G06R/结果.csv": "0ebbe7df170c820f96ccf147cc3874b1939425e082dcddfac8886e9fd09dbff0",
+      "03_在研论文/H_GUI智能体/H02_剩余步数与动作排序/复现/实验/G06R/记录.json": "8a34806b384a9e58b228c6b84ae2856858fe20724aad6625db2a8d65fd4ba964",
+      "03_在研论文/H_GUI智能体/H02_剩余步数与动作排序/复现/实验/G07/回溯.py": "111febde4ba2bb127eb77c8d679e4101516f987db9013ba736c94f36ea30fa91",
+      "03_在研论文/H_GUI智能体/H02_剩余步数与动作排序/复现/实验/G07/日志.txt": "2ba7262842d5b80f51f83304503ba1bb296b48125c1e4ddbf06c25c11874f553",
+      "03_在研论文/H_GUI智能体/H02_剩余步数与动作排序/复现/实验/G07/结果.csv": "fc345e962c58f5e67b832695b4b2199ee2ecf9085982274c023f08ce0c728d85",
+      "03_在研论文/H_GUI智能体/H02_剩余步数与动作排序/复现/实验/G07/记录.json": "2568ca4ff71efc78788906051826f1d52f5cc17c2f90c682b588e4ee3f7020b7",
+      "03_在研论文/H_GUI智能体/H02_剩余步数与动作排序/复现/实验/G08/局部.py": "8e58dde9b104dcb57bbb770453d12bdf976bf749c66bf75b03b8d5b71792cf16",
+      "03_在研论文/H_GUI智能体/H02_剩余步数与动作排序/复现/实验/G08/日志.txt": "d4259fecbe37e00db20b03bf0e4896f22f2307cc142c459d0e3ac97d3cab77c5",
+      "03_在研论文/H_GUI智能体/H02_剩余步数与动作排序/复现/实验/G08/结果.csv": "aac657f2e9d17fc30a2302991ec7cbbcdc5bb4e1576c1b3e97fc64a1f5ed0799",
+      "03_在研论文/H_GUI智能体/H02_剩余步数与动作排序/复现/实验/G08/记录.json": "aa0c50bc3112199509596d81c8035b25e749458323448852a98b3611f9628eee",
+      "03_在研论文/H_GUI智能体/H02_剩余步数与动作排序/复现/局部.py": "8e58dde9b104dcb57bbb770453d12bdf976bf749c66bf75b03b8d5b71792cf16",
+      "03_在研论文/H_GUI智能体/H02_剩余步数与动作排序/复现/整合.sha256": "f242b6b5a818e16d75d450e2aab1de23334aca143cd693ebdfa207514ceffbe2",
+      "03_在研论文/H_GUI智能体/H02_剩余步数与动作排序/复现/补充/E03.log": "daebfcc78602253c50bc88b605688b4ee17e1f0cdc9a000dca2c6b31a1dcbc4b",
+      "03_在研论文/H_GUI智能体/H02_剩余步数与动作排序/复现/补充/E03/H02.csv": "5f1503fe8b8828a0ddd9eff11373e1d52f9fe7b93c21e17ce501827f555a3f6c",
+      "03_在研论文/H_GUI智能体/H02_剩余步数与动作排序/复现/补充/E04.log": "9dc35bb5905cc0eb78a5760975980ab91925cfefb2aff6e95b7e830ceb8cc813",
+      "03_在研论文/H_GUI智能体/H02_剩余步数与动作排序/复现/补充/E04/有理证书.csv": "adb78584aba62ff32f13f20ce26aaaa68756f3079fced38748c76ae17b316532",
+      "03_在研论文/H_GUI智能体/H02_剩余步数与动作排序/复现/补充/摘要.py": "4eb44e037615e68c7a3e419386adeae8d7f1b306092e012d82df242779ce7ee7",
+      "03_在研论文/H_GUI智能体/H02_剩余步数与动作排序/复现/补充/证书.py": "037fdab98f503d324bb32cd9258162afea93b1144c400defc011a217c7d29c81",
+      "03_在研论文/H_GUI智能体/H02_剩余步数与动作排序/复现/证据.csv": "3d713acad28ab0e495075471116e83a8f46acb47d237ee38021c0c7d3e67308d",
+      "03_在研论文/H_GUI智能体/H02_剩余步数与动作排序/复现/送审.sha256": "e294b58e95e714da7ea0955ffb3f1d73ccfea63cebdb44be63879ee15d5a8623",
+      "99_历史归档/评审记录/全项目Q02/理论/冻结.sha256": "0bfa4c61ae1d0e6a18c9304da6cca63d619da053cf6ae8dc3a42fab9a2771ee2",
+      "99_历史归档/评审记录/全项目Q02/理论/实验.csv": "27e7d448318bff6e90b581f0a720a0d0b0693a17d162d23fb6c9f4c7d9263832",
+      "99_历史归档/评审记录/全项目Q02/理论/方案.md": "584593a99456ab0727def8b8bceed3c322988562ea433d047076132d26c5648a",
+      "99_历史归档/评审记录/全项目Q02/理论/证据.csv": "6050e08459ee8a8a6ed474811df6125d1883835b2621a731286907b35da739fc",
+      "99_历史归档/评审记录/全项目Q02/理论/重算.py": "3f9b6845ee7e0af84ce39d92bfc288f46ec776c7899ed63f9ec3ee14f422a440"
+    },
+    "H03": {
+      "03_在研论文/H_GUI智能体/H03_主动验证与最优停止/复现/低阶.py": "2e1d96c26961d45a81bce7a0d7612bf0a52c32c13e4e0ae7e7f5107b3336e198",
+      "03_在研论文/H_GUI智能体/H03_主动验证与最优停止/复现/前置/R02/实验/B01/结果.csv": "ea24229867ec2fa25e2c7f30809075604d944aa5ae2eddf3336bf6678880db5b",
+      "03_在研论文/H_GUI智能体/H03_主动验证与最优停止/复现/实验.csv": "e66fd9ad6b521d2f451c2d5329f9fd15f946aa7ce4968f53d93a2289a49bbf6d",
+      "03_在研论文/H_GUI智能体/H03_主动验证与最优停止/复现/实验/E01/搜索.py": "068f117cd53fb8e49a5c86ef5c56bab6a3e9700b437b05f3d9d150846e9503e8",
+      "03_在研论文/H_GUI智能体/H03_主动验证与最优停止/复现/实验/E01/日志.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "03_在研论文/H_GUI智能体/H03_主动验证与最优停止/复现/实验/E01/结果.csv": "881746bbfc70e88a1c1e3fb1870cdfc52b8129e964760c72ebabf5b9720b58d8",
+      "03_在研论文/H_GUI智能体/H03_主动验证与最优停止/复现/实验/E01/记录.json": "f299cddd74e46cbd4402e3242ff030dd5f27ef336bc802db464b4fca06f4ba4a",
+      "03_在研论文/H_GUI智能体/H03_主动验证与最优停止/复现/实验/E01/运行.py": "b49783e93592e38a63ac9ccec10c13b6d746185c5941bef2f5cdf18b92b85048",
+      "03_在研论文/H_GUI智能体/H03_主动验证与最优停止/复现/实验/E02/低阶.py": "2e1d96c26961d45a81bce7a0d7612bf0a52c32c13e4e0ae7e7f5107b3336e198",
+      "03_在研论文/H_GUI智能体/H03_主动验证与最优停止/复现/实验/E02/日志.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "03_在研论文/H_GUI智能体/H03_主动验证与最优停止/复现/实验/E02/结果.csv": "6c0a8ffe1ee2d47279bc76844b7c65085464acbaf8d310f4aa27f74b8f5e482b",
+      "03_在研论文/H_GUI智能体/H03_主动验证与最优停止/复现/实验/E02/记录.json": "4e30d547211adfb9d5517f6c644734f3ee80beda2ce47403b10cc4ff7693f147",
+      "03_在研论文/H_GUI智能体/H03_主动验证与最优停止/复现/实验/E02/运行.py": "b49783e93592e38a63ac9ccec10c13b6d746185c5941bef2f5cdf18b92b85048",
+      "03_在研论文/H_GUI智能体/H03_主动验证与最优停止/复现/实验/E03/日志.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "03_在研论文/H_GUI智能体/H03_主动验证与最优停止/复现/实验/E03/精确.py": "67cfa7163d12442722698e9a9576bda44567fab4715b474d4ff370c9bcd764b0",
+      "03_在研论文/H_GUI智能体/H03_主动验证与最优停止/复现/实验/E03/结果.csv": "b6372902289570754e45ec4f584a0674d156fef8d3f16448548e1bf10bb87bf6",
+      "03_在研论文/H_GUI智能体/H03_主动验证与最优停止/复现/实验/E03/记录.json": "0eb796a27d7a768576bff9a2f7c1054aba542bb4796411c10c268d825fa9791e",
+      "03_在研论文/H_GUI智能体/H03_主动验证与最优停止/复现/实验/E03/运行.py": "b49783e93592e38a63ac9ccec10c13b6d746185c5941bef2f5cdf18b92b85048",
+      "03_在研论文/H_GUI智能体/H03_主动验证与最优停止/复现/搜索.py": "068f117cd53fb8e49a5c86ef5c56bab6a3e9700b437b05f3d9d150846e9503e8",
+      "03_在研论文/H_GUI智能体/H03_主动验证与最优停止/复现/核验.sha256": "b817791a7284ce40adf4b10c83ca84a520ee5250e9d805ea6714c21722e0fb96",
+      "03_在研论文/H_GUI智能体/H03_主动验证与最优停止/复现/核验方案.sha256": "1bf85ff17d556ce01deca71f23196f8a132d4226b8518119d25ba704ea692039",
+      "03_在研论文/H_GUI智能体/H03_主动验证与最优停止/复现/精确.py": "67cfa7163d12442722698e9a9576bda44567fab4715b474d4ff370c9bcd764b0",
+      "03_在研论文/H_GUI智能体/H03_主动验证与最优停止/复现/证据.csv": "5e1eacae9cd55933d0113e5796bacde81da129a6a031dae32f40f8e8dca756fe",
+      "03_在研论文/H_GUI智能体/H03_主动验证与最优停止/复现/运行.py": "b49783e93592e38a63ac9ccec10c13b6d746185c5941bef2f5cdf18b92b85048",
+      "03_在研论文/H_GUI智能体/H03_主动验证与最优停止/复现/重放.py": "d513bf9780a87b20944018e5322b1a97128591ec38e3a763be7bfc2ad0126f11",
+      "03_在研论文/H_GUI智能体/H03_主动验证与最优停止/复现/重放01.txt": "c3fab300b1ed6d180ea64a9a437550821c7af006921061de6620bf7ea3c00f05",
+      "03_在研论文/H_GUI智能体/H03_主动验证与最优停止/复现/预案.sha256": "b757aca17fb15a703555568018e4d6ed6ccb00570e44c6c7a000d51757715787",
+      "99_历史归档/评审记录/全项目Q02/理论/E01/A02.csv": "e65bda639bcbe01df4e928bf15d0947b6cac5d4d19ecf0d45e3c616df1d8145d",
+      "99_历史归档/评审记录/全项目Q02/理论/E01/A04.csv": "8a10b8f610694580e3fdd9f5205456d12fd58ef5a3070b16f3dde4b5d416c1cc",
+      "99_历史归档/评审记录/全项目Q02/理论/E01/A05.csv": "148c4cf411fc1580c0391d992def75a87ba954ccdc7c8cd72a65d258848d133b",
+      "99_历史归档/评审记录/全项目Q02/理论/E01/H01.csv": "6350884846785a1162f7ca74d58bc68765e6fcdf89819198c92ef3cc14e6d7e8",
+      "99_历史归档/评审记录/全项目Q02/理论/E01/H03.csv": "ec18a00b1e330f24aeab6613498c2860c9c7b0f964f7a88951896d64672a0784",
+      "99_历史归档/评审记录/全项目Q02/理论/冻结.sha256": "0bfa4c61ae1d0e6a18c9304da6cca63d619da053cf6ae8dc3a42fab9a2771ee2",
+      "99_历史归档/评审记录/全项目Q02/理论/实验.csv": "27e7d448318bff6e90b581f0a720a0d0b0693a17d162d23fb6c9f4c7d9263832",
+      "99_历史归档/评审记录/全项目Q02/理论/方案.md": "584593a99456ab0727def8b8bceed3c322988562ea433d047076132d26c5648a",
+      "99_历史归档/评审记录/全项目Q02/理论/证据.csv": "6050e08459ee8a8a6ed474811df6125d1883835b2621a731286907b35da739fc",
+      "99_历史归档/评审记录/全项目Q02/理论/边界.py": "60f11c624244d853ebfc4e6ed79d56aa7d63a536a507d6e02e7d98ed3b910a0d",
+      "99_历史归档/评审记录/全项目Q02/理论/重算.py": "3f9b6845ee7e0af84ce39d92bfc288f46ec776c7899ed63f9ec3ee14f422a440"
+    }
+  },
+  "复算": {
+    "理论": {
+      "03_在研论文/A_机器人仿真与策略学习/A01_成对干预与策略鲁棒性/R05/审查/加权02.py": [
+        "03_在研论文/A_机器人仿真与策略学习/A01_成对干预与策略鲁棒性/复现/审查/加权02.py",
+        "4449b1c4ce4374f61153c80085be35c2150c74de3c26fce7aca9bd32ce7da6b1"
+      ],
+      "03_在研论文/A_机器人仿真与策略学习/A03_异成本仿真与风险估计/R08/residue.py": [
+        "03_在研论文/A_机器人仿真与策略学习/A03_异成本仿真与风险估计/复现/residue.py",
+        "f22e06a7ed1ea7adffb9550bb9a8a49949c9182253e766d4cb4a1ad9896fd0bb"
+      ],
+      "04_同行评审/全项目Q02/理论/E01.log": [
+        "99_历史归档/评审记录/全项目Q02/理论/E01.log",
+        "df1fc5736544fa1ef3cd6577838141578d8e06cea05ceb14a1bfe55ac42956e6"
+      ],
+      "04_同行评审/全项目Q02/理论/E01/A02.csv": [
+        "99_历史归档/评审记录/全项目Q02/理论/E01/A02.csv",
+        "e65bda639bcbe01df4e928bf15d0947b6cac5d4d19ecf0d45e3c616df1d8145d"
+      ],
+      "04_同行评审/全项目Q02/理论/E01/A04.csv": [
+        "99_历史归档/评审记录/全项目Q02/理论/E01/A04.csv",
+        "8a10b8f610694580e3fdd9f5205456d12fd58ef5a3070b16f3dde4b5d416c1cc"
+      ],
+      "04_同行评审/全项目Q02/理论/E01/A05.csv": [
+        "99_历史归档/评审记录/全项目Q02/理论/E01/A05.csv",
+        "148c4cf411fc1580c0391d992def75a87ba954ccdc7c8cd72a65d258848d133b"
+      ],
+      "04_同行评审/全项目Q02/理论/E01/H01.csv": [
+        "99_历史归档/评审记录/全项目Q02/理论/E01/H01.csv",
+        "6350884846785a1162f7ca74d58bc68765e6fcdf89819198c92ef3cc14e6d7e8"
+      ],
+      "04_同行评审/全项目Q02/理论/E01/H03.csv": [
+        "99_历史归档/评审记录/全项目Q02/理论/E01/H03.csv",
+        "ec18a00b1e330f24aeab6613498c2860c9c7b0f964f7a88951896d64672a0784"
+      ],
+      "04_同行评审/全项目Q02/理论/E02.log": [
+        "99_历史归档/评审记录/全项目Q02/理论/E02.log",
+        "d90be420247af40bf0cee7e5ba06109f86c9f6a2952f268a8da4f674a04da940"
+      ],
+      "04_同行评审/全项目Q02/理论/E02/A01.csv": [
+        "99_历史归档/评审记录/全项目Q02/理论/E02/A01.csv",
+        "b87b2fa34d53ee6a19f7ac8c6dada1ec72b6f557ea5066238219b9ea614d4558"
+      ],
+      "04_同行评审/全项目Q02/理论/E02/A03.csv": [
+        "99_历史归档/评审记录/全项目Q02/理论/E02/A03.csv",
+        "b5b118f2576c159d3795dcbd24e1dc16ff1979fdc9064992abaf449a913be2f6"
+      ],
+      "04_同行评审/全项目Q02/理论/E03.log": [
+        "03_在研论文/H_GUI智能体/H02_剩余步数与动作排序/复现/补充/E03.log",
+        "daebfcc78602253c50bc88b605688b4ee17e1f0cdc9a000dca2c6b31a1dcbc4b"
+      ],
+      "04_同行评审/全项目Q02/理论/E03/H02.csv": [
+        "03_在研论文/H_GUI智能体/H02_剩余步数与动作排序/复现/补充/E03/H02.csv",
+        "5f1503fe8b8828a0ddd9eff11373e1d52f9fe7b93c21e17ce501827f555a3f6c"
+      ],
+      "04_同行评审/全项目Q02/理论/E04.log": [
+        "03_在研论文/H_GUI智能体/H02_剩余步数与动作排序/复现/补充/E04.log",
+        "9dc35bb5905cc0eb78a5760975980ab91925cfefb2aff6e95b7e830ceb8cc813"
+      ],
+      "04_同行评审/全项目Q02/理论/E04/有理证书.csv": [
+        "03_在研论文/H_GUI智能体/H02_剩余步数与动作排序/复现/补充/E04/有理证书.csv",
+        "adb78584aba62ff32f13f20ce26aaaa68756f3079fced38748c76ae17b316532"
+      ],
+      "04_同行评审/全项目Q02/理论/E05.log": [
+        "03_在研论文/A_机器人仿真与策略学习/A05_仿真判定与选择性风险/复现/补充/E05.log",
+        "fcfcff97cc11accd5f464169cae64deb3416e30e2bdfbbb59ba6fe21aa587e00"
+      ],
+      "04_同行评审/全项目Q02/理论/E05/A05.csv": [
+        "03_在研论文/A_机器人仿真与策略学习/A05_仿真判定与选择性风险/复现/补充/E05/A05.csv",
+        "1d04cba688c52005557c9a0733f84960b4d8030257d00df53df0902dd9e71dec"
+      ],
+      "04_同行评审/全项目Q02/理论/冻结.sha256": [
+        "99_历史归档/评审记录/全项目Q02/理论/冻结.sha256",
+        "0bfa4c61ae1d0e6a18c9304da6cca63d619da053cf6ae8dc3a42fab9a2771ee2"
+      ],
+      "04_同行评审/全项目Q02/理论/分配.py": [
+        "99_历史归档/评审记录/全项目Q02/理论/分配.py",
+        "841478259210bb34972a0ca93e88e1d91b15765089d48d5022b8af752189155b"
+      ],
+      "04_同行评审/全项目Q02/理论/摘要.py": [
+        "03_在研论文/H_GUI智能体/H02_剩余步数与动作排序/复现/补充/摘要.py",
+        "4eb44e037615e68c7a3e419386adeae8d7f1b306092e012d82df242779ce7ee7"
+      ],
+      "04_同行评审/全项目Q02/理论/方案.md": [
+        "99_历史归档/评审记录/全项目Q02/理论/方案.md",
+        "584593a99456ab0727def8b8bceed3c322988562ea433d047076132d26c5648a"
+      ],
+      "04_同行评审/全项目Q02/理论/相关.py": [
+        "03_在研论文/A_机器人仿真与策略学习/A05_仿真判定与选择性风险/复现/补充/相关.py",
+        "c7b6b8b9d886bf30b2b305c1411b324daddab5203337eff843cca9c2dc3144fc"
+      ],
+      "04_同行评审/全项目Q02/理论/证书.py": [
+        "03_在研论文/H_GUI智能体/H02_剩余步数与动作排序/复现/补充/证书.py",
+        "037fdab98f503d324bb32cd9258162afea93b1144c400defc011a217c7d29c81"
+      ],
+      "04_同行评审/全项目Q02/理论/边界.py": [
+        "99_历史归档/评审记录/全项目Q02/理论/边界.py",
+        "60f11c624244d853ebfc4e6ed79d56aa7d63a536a507d6e02e7d98ed3b910a0d"
+      ],
+      "04_同行评审/全项目Q02/理论/重算.log": [
+        "99_历史归档/评审记录/全项目Q02/理论/重算.log",
+        "b689a419b405c8b9f79f32abb1245633d0143ab74eb730b75097b90c1bb96e45"
+      ],
+      "04_同行评审/全项目Q02/理论/重算.py": [
+        "99_历史归档/评审记录/全项目Q02/理论/重算.py",
+        "3f9b6845ee7e0af84ce39d92bfc288f46ec776c7899ed63f9ec3ee14f422a440"
+      ],
+      "04_同行评审/全项目Q02/理论/重算02.log": [
+        "99_历史归档/评审记录/全项目Q02/理论/重算02.log",
+        "36fb0d52b2a9a610c0ea6f12e422a7742e230e0dfcf2a5a8c3a540b2949b2c9c"
+      ]
+    },
+    "AIHT": {
+      "03_在研论文/AIHT2027/补充07/B3501.log": [
+        "03_在研论文/AIHT2027/3.5_vLLMSimulator/复现/补充/B3501.log",
+        "c67f87575ecd26dbd402d75fc6fc2ef8ba1393fb5fa0caf859c8bdece2dd068a"
+      ],
+      "03_在研论文/AIHT2027/补充07/B3501/meta.json": [
+        "03_在研论文/AIHT2027/3.5_vLLMSimulator/复现/补充/B3501/meta.json",
+        "9a64b06170c5a0c5220d02f25ca033949137acd1b2568a67369e4cebe994dc60"
+      ],
+      "03_在研论文/AIHT2027/补充07/timer.py": [
+        "03_在研论文/AIHT2027/3.5_vLLMSimulator/复现/补充/timer.py",
+        "5198d3f864d28869887563fd987a526f0518ce477701c07ec16041143e89d5cc"
+      ],
+      "03_在研论文/AIHT2027/补充07/base.py": [
+        "03_在研论文/AIHT2027/补充07/base.py",
+        "957ed5c9e7f2cef107369ea1afa58929c0e033b8daa76e49942f69e0f5d0c41d"
+      ],
+      "03_在研论文/AIHT2027/补充07/方案.md": [
+        "03_在研论文/AIHT2027/补充07/方案.md",
+        "435b00967455d82eab0f6f5de3cb76da0d3c9e8c150e79c9737622def82a434f"
+      ],
+      "03_在研论文/AIHT2027/3.5_vLLMSimulator/R04/run.py": [
+        "03_在研论文/AIHT2027/3.5_vLLMSimulator/复现/前置/R04/run.py",
+        "e822b173cead2d85e1da9c94d9b3b0a3afb70b7377fc98aac93ff8c56dfe878b"
+      ],
+      "03_在研论文/AIHT2027/补充07/计时方案.md": [
+        "03_在研论文/AIHT2027/补充07/计时方案.md",
+        "de328124ed5e981daebf1bd40a693486abf10808d89555bda0b8dd8fd990d68c"
+      ],
+      "03_在研论文/AIHT2027/补充07/B3501/raw.json": [
+        "03_在研论文/AIHT2027/3.5_vLLMSimulator/复现/补充/B3501/raw.json",
+        "d08cf36deb1c7fad3a9200aa17431585b5d0e50028897cfdb1e11cb74b76306f"
+      ],
+      "03_在研论文/AIHT2027/补充07/B3502.log": [
+        "03_在研论文/AIHT2027/3.5_vLLMSimulator/复现/补充/B3502.log",
+        "88b607bc880d001fa0dcb8f15469e321baf95d0dca0e03d4009f8e5543aed1e2"
+      ],
+      "03_在研论文/AIHT2027/补充07/B3502/meta.json": [
+        "03_在研论文/AIHT2027/3.5_vLLMSimulator/复现/补充/B3502/meta.json",
+        "bd81a97b2289733a1f2138009b61ba4eff98400e42fff78378939dc72c562f6e"
+      ],
+      "03_在研论文/AIHT2027/补充07/B3502/raw.json": [
+        "03_在研论文/AIHT2027/3.5_vLLMSimulator/复现/补充/B3502/raw.json",
+        "ec028a8efe5a843c62c52a4dd6d0fb21b0b3c2b8d250314049bf3df4a4d89b90"
+      ],
+      "03_在研论文/AIHT2027/补充07/B3503.log": [
+        "03_在研论文/AIHT2027/3.5_vLLMSimulator/复现/补充/B3503.log",
+        "25b5516f29d185e295cd6a24a2bd2c951f31aec06895665860791c9870bb467f"
+      ],
+      "03_在研论文/AIHT2027/补充07/B3503/meta.json": [
+        "03_在研论文/AIHT2027/3.5_vLLMSimulator/复现/补充/B3503/meta.json",
+        "0d3a248d82ef0b86e5e46ef36fb6be7c01d71bd79e141ba7f3e3dd1cf53dd501"
+      ],
+      "03_在研论文/AIHT2027/补充07/B3503/raw.json": [
+        "03_在研论文/AIHT2027/3.5_vLLMSimulator/复现/补充/B3503/raw.json",
+        "24d88d78bd0780f8a72b927ee0dfe2725cb6bce367b144cb3f4e9712fad9266e"
+      ],
+      "03_在研论文/AIHT2027/补充07/F01.log": [
+        "03_在研论文/AIHT2027/3.3_Diffusion模型计算资源优化/复现/补充/F01.log",
+        "aa2f35340e73d1df54f53e38ec0ef4c32b3586cc8b90bacbc469e6f5de0474d3"
+      ],
+      "03_在研论文/AIHT2027/补充07/F01/cal.json": [
+        "03_在研论文/AIHT2027/3.3_Diffusion模型计算资源优化/复现/补充/F01/cal.json",
+        "aaa44d2529ef806332335bf593e5cefb09145a73b0c110d2c2c3471977a0cd80"
+      ],
+      "03_在研论文/AIHT2027/补充07/F01/meta.json": [
+        "03_在研论文/AIHT2027/3.3_Diffusion模型计算资源优化/复现/补充/F01/meta.json",
+        "42f904f53c406640115eb0ed12622adbdeee437c7a291b7273b817912d4fd8bd"
+      ],
+      "03_在研论文/AIHT2027/补充07/diffusion.py": [
+        "03_在研论文/AIHT2027/3.3_Diffusion模型计算资源优化/复现/补充/diffusion.py",
+        "1785ae304da9f1692324b49f0cc39a9d0be6c73c9f88605643ee76302be4ecaa"
+      ],
+      "03_在研论文/AIHT2027/补充07/F01/test.json": [
+        "03_在研论文/AIHT2027/3.3_Diffusion模型计算资源优化/复现/补充/F01/test.json",
+        "088be8a350412adb82944739938aa55bee3912740911642d6c16850018ee78b8"
+      ],
+      "03_在研论文/AIHT2027/补充07/K01.log": [
+        "03_在研论文/AIHT2027/补充07/K01.log",
+        "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      ],
+      "03_在研论文/AIHT2027/补充07/K01/cache.json": [
+        "03_在研论文/AIHT2027/补充07/K01/cache.json",
+        "9c973fbb151f4e95a8b998960303c31955f7a787f8e0b078daef61788742ff78"
+      ],
+      "03_在研论文/AIHT2027/补充07/K01/meta.json": [
+        "03_在研论文/AIHT2027/补充07/K01/meta.json",
+        "a4f92c6252a458197593a7472dd5aefd2094b0b002903e024077a215f6db4c65"
+      ],
+      "03_在研论文/AIHT2027/补充07/cache.py": [
+        "03_在研论文/AIHT2027/补充07/cache.py",
+        "6a2ef46a1574831b89e1f4889723b24c63f6a4e33731760733a0fd886ec6a1f0"
+      ],
+      "03_在研论文/AIHT2027/3.2_AgenticKVCache仿真器/R07/replay.py": [
+        "03_在研论文/AIHT2027/3.2_AgenticKVCache仿真器/复现/replay.py",
+        "8a98c6df220682bf7b75c96a637385d68cfc638c014658560e3a30eda1368451"
+      ],
+      "03_在研论文/AIHT2027/radix04.py": [
+        "03_在研论文/AIHT2027/共享复现/radix04.py",
+        "b347c0b48a2592981b911a7bae140374515e5de54299cda72d63f8612b298e48"
+      ],
+      "03_在研论文/AIHT2027/weka04.py": [
+        "03_在研论文/AIHT2027/共享复现/weka04.py",
+        "0828075a67d7747760ebcd059cd892b5f9cbc3227d8565c7d1f38cc7f1e07e8b"
+      ],
+      "03_在研论文/AIHT2027/补充07/K01/moe.json": [
+        "03_在研论文/AIHT2027/补充07/K01/moe.json",
+        "4f2f38e2449ea6a0540457880b4049b2bf806c96b3f1f81fb2ef80067e649376"
+      ],
+      "03_在研论文/AIHT2027/补充07/L01.log": [
+        "03_在研论文/AIHT2027/补充07/L01.log",
+        "1cc15ae7dd07056c5fa0d92f44a044e3fe0c4e80c4b462053500d732da2ab57c"
+      ],
+      "03_在研论文/AIHT2027/补充07/L01/batch.json": [
+        "03_在研论文/AIHT2027/补充07/L01/batch.json",
+        "13849c555a26b58e1e58e6c79a791bf9bd0012fd99c420a99890208d9bf47a6f"
+      ],
+      "03_在研论文/AIHT2027/补充07/L01/fault.json": [
+        "03_在研论文/AIHT2027/补充07/L01/fault.json",
+        "acb50e0770bf564bbda22a1e06cb2a5f3bd89ceca7db5543d1a1557c3c3ed055"
+      ],
+      "03_在研论文/AIHT2027/补充07/L01/layer0.npz": [
+        "03_在研论文/AIHT2027/补充07/L01/layer0.npz",
+        "8d5130459d6ec8d2929bb4ebef3dc1b7b36a584b83998c920e4232346dd40418"
+      ],
+      "03_在研论文/AIHT2027/补充07/L01/layer13.npz": [
+        "03_在研论文/AIHT2027/补充07/L01/layer13.npz",
+        "44e0fce9633d395f7f9758c27b37c8568d0bd06289bc45832f8b7e2bbef2ddd6"
+      ],
+      "03_在研论文/AIHT2027/补充07/L01/layer27.npz": [
+        "03_在研论文/AIHT2027/补充07/L01/layer27.npz",
+        "8db82d42a947670455573e14cea9a84b8d44f5043a9dbe6fd058f4fe3e044d18"
+      ],
+      "03_在研论文/AIHT2027/补充07/L01/meta.json": [
+        "03_在研论文/AIHT2027/补充07/L01/meta.json",
+        "f7c0206068d8e7f6d2289c9eae272dcf68d6ba8e583fa7fa9a3f82f5a4a30387"
+      ],
+      "03_在研论文/AIHT2027/补充07/language.py": [
+        "03_在研论文/AIHT2027/补充07/language.py",
+        "6fe618cd148ccb0f192f342347c876a31444a1da045da2af6dd02b976be8724b"
+      ],
+      "03_在研论文/AIHT2027/1.1_AMDOpenKDA/R04/results.json": [
+        "03_在研论文/AIHT2027/1.1_AMDOpenKDA/复现/前置/R04/results.json",
+        "e8376be0ac1d6db1ce4239626c0c8415cac3b6f365b642a924725dc838c7c151"
+      ],
+      "03_在研论文/AIHT2027/补充07/L01/trajectory.json": [
+        "03_在研论文/AIHT2027/补充07/L01/trajectory.json",
+        "7c1a15512bddf5fbca1d42a8e212c2493c1756cb296364d2b07d67fa53c1b8ef"
+      ],
+      "03_在研论文/AIHT2027/补充07/P02.log": [
+        "03_在研论文/AIHT2027/2.3_AgenticRL训推协同/复现/补充/P02.log",
+        "c62c32a7a3190c3c7aa0e7c28b77971f484812718c38be869f5e117ae8b141c0"
+      ],
+      "03_在研论文/AIHT2027/补充07/P02/error.txt": [
+        "03_在研论文/AIHT2027/2.3_AgenticRL训推协同/复现/补充/P02/error.txt",
+        "39f7abcd4a15dc7bf4f52e1fb566afe405aa1a4062ae9005ad118772c39a15b3"
+      ],
+      "03_在研论文/AIHT2027/补充07/P02/meta.json": [
+        "03_在研论文/AIHT2027/2.3_AgenticRL训推协同/复现/补充/P02/meta.json",
+        "19cbafcd69ca1e8b7740242206b7ca87424db20f377b5699772cef0ea7817b75"
+      ],
+      "03_在研论文/AIHT2027/补充07/P02/失败源码.py": [
+        "03_在研论文/AIHT2027/2.3_AgenticRL训推协同/复现/补充/P02/失败源码.py",
+        "94f640b873eca50b22dda74b6ae7e48cf02f8b6c1adb85e5b594eaa915636419"
+      ],
+      "03_在研论文/AIHT2027/补充07/P03.log": [
+        "03_在研论文/AIHT2027/2.3_AgenticRL训推协同/复现/补充/P03.log",
+        "aaf7e60711f0b15d7ce8c348d3cda4ea2bb0342b63c20ce45f2a7cefdb0317e1"
+      ],
+      "03_在研论文/AIHT2027/补充07/P03/meta.json": [
+        "03_在研论文/AIHT2027/2.3_AgenticRL训推协同/复现/补充/P03/meta.json",
+        "e0edf4536c0d93033e7f469bd4a59fbf3a5838d254c2b5c2c16344c19d3e6a76"
+      ],
+      "03_在研论文/AIHT2027/补充07/refresh.py": [
+        "03_在研论文/AIHT2027/2.3_AgenticRL训推协同/复现/补充/refresh.py",
+        "f052c216cfbedb226f0f7e745e907f48a8e289760501b62b4181842357ec48a0"
+      ],
+      "03_在研论文/AIHT2027/补充05/P23.py": [
+        "03_在研论文/AIHT2027/共享复现/补充05/P23.py",
+        "bc69e92d53b20021bd0dcfa516771ee108f11f4bce8a52c2977fc5ccf71f9caf"
+      ],
+      "03_在研论文/AIHT2027/补充05/P23a/raw.json": [
+        "03_在研论文/AIHT2027/共享复现/补充05/P23a/raw.json",
+        "8e780047b08d933d883f89e64d5ed41fd124b4bcc52752c5cf4a66217fdfaad3"
+      ],
+      "03_在研论文/AIHT2027/补充07/P03/raw.json": [
+        "03_在研论文/AIHT2027/2.3_AgenticRL训推协同/复现/补充/P03/raw.json",
+        "c9c68f03e71709e9e0313cdac82705a1dccdb77159b2e5c732360b74afef7c69"
+      ],
+      "03_在研论文/AIHT2027/补充07/T02.log": [
+        "03_在研论文/AIHT2027/7.1_LiteRT低比特量化与异构加速/复现/补充/T02.log",
+        "d46ea5e3054b5ea645bcf053b27d586f0b4908b976e3b23c2df3edd0063b7604"
+      ],
+      "03_在研论文/AIHT2027/补充07/T02/h710056-1.npz": [
+        "03_在研论文/AIHT2027/7.1_LiteRT低比特量化与异构加速/复现/补充/T02/h710056-1.npz",
+        "530c58d956e35058c7ffcf2ce3e1060a1b326ba4ac0cdab5fca39f6eca3a8012"
+      ],
+      "03_在研论文/AIHT2027/补充07/T02/h710056-13.npz": [
+        "03_在研论文/AIHT2027/7.1_LiteRT低比特量化与异构加速/复现/补充/T02/h710056-13.npz",
+        "9d6c1e5e4742bcd3438718afe071615e9aecde0a3295822277fbb6d206e35512"
+      ],
+      "03_在研论文/AIHT2027/补充07/T02/h710056-30.npz": [
+        "03_在研论文/AIHT2027/7.1_LiteRT低比特量化与异构加速/复现/补充/T02/h710056-30.npz",
+        "7844844771e2f5dacd86630c2e40145896a1b7864e4c8b51cc8328e256d75766"
+      ],
+      "03_在研论文/AIHT2027/补充07/T02/h710067-1.npz": [
+        "03_在研论文/AIHT2027/7.1_LiteRT低比特量化与异构加速/复现/补充/T02/h710067-1.npz",
+        "2f797d24cf40c2f636d0ebee163e23e7fef7e3c6cb16a8b9f77875da5c0fd106"
+      ],
+      "03_在研论文/AIHT2027/补充07/T02/h710067-13.npz": [
+        "03_在研论文/AIHT2027/7.1_LiteRT低比特量化与异构加速/复现/补充/T02/h710067-13.npz",
+        "503bef688de323789c28e90b99d08c5b09ce68fd358e2ce74018111ac07b25c4"
+      ],
+      "03_在研论文/AIHT2027/补充07/T02/h710067-30.npz": [
+        "03_在研论文/AIHT2027/7.1_LiteRT低比特量化与异构加速/复现/补充/T02/h710067-30.npz",
+        "71ef15df7696314e06f4e15ed26cacc02b0025ed4aab904d7cc7d7575301d481"
+      ],
+      "03_在研论文/AIHT2027/补充07/T02/h710088-1.npz": [
+        "03_在研论文/AIHT2027/7.1_LiteRT低比特量化与异构加速/复现/补充/T02/h710088-1.npz",
+        "149c070a5040b524858f550c00a99d3a74cddb1a05905aae5a76e1e7ed9f2bf8"
+      ],
+      "03_在研论文/AIHT2027/补充07/T02/h710088-13.npz": [
+        "03_在研论文/AIHT2027/7.1_LiteRT低比特量化与异构加速/复现/补充/T02/h710088-13.npz",
+        "b8f57add318ddf8f1e2744e02b2a233b4d66d945c7bc9359ea6f408106fb059e"
+      ],
+      "03_在研论文/AIHT2027/补充07/T02/h710088-30.npz": [
+        "03_在研论文/AIHT2027/7.1_LiteRT低比特量化与异构加速/复现/补充/T02/h710088-30.npz",
+        "3bf88911af57bf24758f4bd867a7e2572e6fd6bca3b3f60be16a0a33509a2498"
+      ],
+      "03_在研论文/AIHT2027/补充07/T02/h720005-1.npz": [
+        "03_在研论文/AIHT2027/7.1_LiteRT低比特量化与异构加速/复现/补充/T02/h720005-1.npz",
+        "a155e592540b4e34a88b5a685b7423f0ef7c554aef535c026591a9cdbd64d6da"
+      ],
+      "03_在研论文/AIHT2027/补充07/T02/h720005-13.npz": [
+        "03_在研论文/AIHT2027/7.1_LiteRT低比特量化与异构加速/复现/补充/T02/h720005-13.npz",
+        "4246aba6aa0a8d8c8ce16cfcf21d3500677fde7436b9a3243b00a74341d9ad36"
+      ],
+      "03_在研论文/AIHT2027/补充07/T02/h720005-30.npz": [
+        "03_在研论文/AIHT2027/7.1_LiteRT低比特量化与异构加速/复现/补充/T02/h720005-30.npz",
+        "5e6599143b07d00b5547c47a935dd418e955a9ba73368776e28a6a8b5b0acc44"
+      ],
+      "03_在研论文/AIHT2027/补充07/T02/h720018-13.npz": [
+        "03_在研论文/AIHT2027/7.1_LiteRT低比特量化与异构加速/复现/补充/T02/h720018-13.npz",
+        "f1fa6b3a5f59d8929f6100bf2b6f0ff5cc9af80f6e8b58453ee66a6ea434e7ee"
+      ],
+      "03_在研论文/AIHT2027/补充07/T02/h720040-1.npz": [
+        "03_在研论文/AIHT2027/7.1_LiteRT低比特量化与异构加速/复现/补充/T02/h720040-1.npz",
+        "2b52e1cb7f962ef46550e84faf1191a7d449e15d879149b3043fe5f24bacfc76"
+      ],
+      "03_在研论文/AIHT2027/补充07/T02/h720040-13.npz": [
+        "03_在研论文/AIHT2027/7.1_LiteRT低比特量化与异构加速/复现/补充/T02/h720040-13.npz",
+        "66e6372c197392fed9eadc78f52b74101b5a2d312e19bffdf7773deba3a4feb2"
+      ],
+      "03_在研论文/AIHT2027/补充07/T02/h720040-30.npz": [
+        "03_在研论文/AIHT2027/7.1_LiteRT低比特量化与异构加速/复现/补充/T02/h720040-30.npz",
+        "9ada3b23732cc5211c5d57e51a5c862018850d3509e1ed27472973ea275cac9c"
+      ],
+      "03_在研论文/AIHT2027/补充07/T02/h720065-1.npz": [
+        "03_在研论文/AIHT2027/7.1_LiteRT低比特量化与异构加速/复现/补充/T02/h720065-1.npz",
+        "f23caf292b6dbd41aeedbd23d7a0e188e17c84839076c5b5019b0d5b1ac226d7"
+      ],
+      "03_在研论文/AIHT2027/补充07/T02/h720234-1.npz": [
+        "03_在研论文/AIHT2027/7.1_LiteRT低比特量化与异构加速/复现/补充/T02/h720234-1.npz",
+        "a2b91fe71a6c6ccedde54bb3fce578245cf6e947e5eb7712f1d3f46e4600efd2"
+      ],
+      "03_在研论文/AIHT2027/补充07/T02/h720249-1.npz": [
+        "03_在研论文/AIHT2027/7.1_LiteRT低比特量化与异构加速/复现/补充/T02/h720249-1.npz",
+        "5bef816c62ba57350ecb994f3051992f57c7852b12eab6ade4eb9ab4880f1dec"
+      ],
+      "03_在研论文/AIHT2027/补充07/T02/h720260-1.npz": [
+        "03_在研论文/AIHT2027/7.1_LiteRT低比特量化与异构加速/复现/补充/T02/h720260-1.npz",
+        "9c9a0d85b2cde5ac64627cd0fe48175d4ab8a0b947eb9090d8315b05063c75e1"
+      ],
+      "03_在研论文/AIHT2027/补充07/T02/h720260-13.npz": [
+        "03_在研论文/AIHT2027/7.1_LiteRT低比特量化与异构加速/复现/补充/T02/h720260-13.npz",
+        "69b010d3795ef64e739d509ad6bc9bfc61089c4b06418f46a40190552bab8604"
+      ],
+      "03_在研论文/AIHT2027/补充07/T02/h720260-30.npz": [
+        "03_在研论文/AIHT2027/7.1_LiteRT低比特量化与异构加速/复现/补充/T02/h720260-30.npz",
+        "09a7c38e77eee18595859d830a962affbdfd6a3c7a31dc5383e4a79f69ae12dc"
+      ],
+      "03_在研论文/AIHT2027/补充07/T02/h720278-13.npz": [
+        "03_在研论文/AIHT2027/7.1_LiteRT低比特量化与异构加速/复现/补充/T02/h720278-13.npz",
+        "5595e72caa82d3391748c92effec2532527413e5b3962c63735661ae8bf0d635"
+      ],
+      "03_在研论文/AIHT2027/补充07/T02/meta.json": [
+        "03_在研论文/AIHT2027/7.1_LiteRT低比特量化与异构加速/复现/补充/T02/meta.json",
+        "777685d248c0a5fd4ff3c081662d32a3aa7a9e1df318de1ee33517b50656f832"
+      ],
+      "03_在研论文/AIHT2027/补充07/lite.py": [
+        "03_在研论文/AIHT2027/7.1_LiteRT低比特量化与异构加速/复现/补充/lite.py",
+        "d06ef01c657c96d5923bb8b9276fa5ac5e5ba7f7b61aa2ae87ea5b7d9a8544db"
+      ],
+      "03_在研论文/AIHT2027/7.1_LiteRT低比特量化与异构加速/R07/cross.py": [
+        "03_在研论文/AIHT2027/7.1_LiteRT低比特量化与异构加速/复现/前置/R07/cross.py",
+        "77e73924060a55217c16d857e9b6d8916724a2f7e89ea85bd79ba44709fc030e"
+      ],
+      "03_在研论文/AIHT2027/7.1_LiteRT低比特量化与异构加速/R07/实验/T01/raw.json": [
+        "03_在研论文/AIHT2027/7.1_LiteRT低比特量化与异构加速/复现/前置/R07/实验/T01/raw.json",
+        "650797db27519ab763d31bce6c949536d72fb6bc6c3e9c001eaa6bada69ad28b"
+      ],
+      "03_在研论文/AIHT2027/补充05/P71a/raw.json": [
+        "03_在研论文/AIHT2027/共享复现/补充05/P71a/raw.json",
+        "c0151ec714963946645e46e372aad5d2bafc99d5cbff62d6aa7cdd5851800e98"
+      ],
+      "03_在研论文/AIHT2027/补充07/T02/ops.json": [
+        "03_在研论文/AIHT2027/7.1_LiteRT低比特量化与异构加速/复现/补充/T02/ops.json",
+        "1cd606627ebb010f0728a570c92e97751bc12a81c7f70b7b45b755769a19be71"
+      ],
+      "03_在研论文/AIHT2027/补充07/T02/raw.json": [
+        "03_在研论文/AIHT2027/7.1_LiteRT低比特量化与异构加速/复现/补充/T02/raw.json",
+        "afffcabae216da82bfbb639a41b9dbd1e3c5221d0fa4328dfa6d950da396301e"
+      ],
+      "03_在研论文/AIHT2027/补充07/V02.log": [
+        "03_在研论文/AIHT2027/2.5_RL训推零误差/复现/补充/V02.log",
+        "4c2e993e83712a6c40c55a4dea81d0ad1004601b5b208b4c81a21f171fb7fa1a"
+      ],
+      "03_在研论文/AIHT2027/补充07/V02/meta.json": [
+        "03_在研论文/AIHT2027/2.5_RL训推零误差/复现/补充/V02/meta.json",
+        "13a3fba1db0c6235424b55451e8aa7ab0df487e5ac77bd74a1c993f9ee25635c"
+      ],
+      "03_在研论文/AIHT2027/补充07/held.py": [
+        "03_在研论文/AIHT2027/2.5_RL训推零误差/复现/补充/held.py",
+        "53b650fb58e95a0dfd5e668eea3dfcbdad45adcbad8341b0aaccd2c4fc6fe4b3"
+      ],
+      "03_在研论文/AIHT2027/补充07/留出方案.md": [
+        "03_在研论文/AIHT2027/补充07/留出方案.md",
+        "95d1b22aeae7bf8a122854803f4ef5d32b226697753c49097dd40351e1e7e954"
+      ],
+      "03_在研论文/AIHT2027/补充07/V02/raw.json": [
+        "03_在研论文/AIHT2027/2.5_RL训推零误差/复现/补充/V02/raw.json",
+        "05c0caa61919906c819abbdda50a0df93b2b5d947ea05dc4724921c153513c50"
+      ],
+      "03_在研论文/AIHT2027/补充07/check.py": [
+        "03_在研论文/AIHT2027/补充07/check.py",
+        "0a1094957325fde141db1978daa472a59a22d47de0db0d2225847db6351b1244"
+      ],
+      "03_在研论文/AIHT2027/补充07/check01.py": [
+        "03_在研论文/AIHT2027/补充07/check01.py",
+        "556a4bca309c8a11c62c75718380691c3296b068ecf4cc539dc516152135ed0b"
+      ],
+      "03_在研论文/AIHT2027/补充07/verify_more.py": [
+        "03_在研论文/AIHT2027/补充07/verify_more.py",
+        "ebd69b2bd844575302ade380df65c7415117d82878db9f638fb45f2213166d04"
+      ],
+      "03_在研论文/AIHT2027/补充07/冻结.sha256": [
+        "03_在研论文/AIHT2027/补充07/冻结.sha256",
+        "300f9afe056d0a8e6ddec209512706fd82d7d08de8e5da5b2c5e3e671e4673d9"
+      ],
+      "03_在研论文/AIHT2027/补充07/复算01.txt": [
+        "03_在研论文/AIHT2027/补充07/复算01.txt",
+        "bb281caa2f745412c4e3e94ce71c84a06b9ef8592cd4f33f27263a9d01e6954e"
+      ],
+      "03_在研论文/AIHT2027/补充07/复算02.txt": [
+        "03_在研论文/AIHT2027/补充07/复算02.txt",
+        "5cfa42dfee27a738c37794ce3a67ee67c9a1da782590af491ecee0a0e696a625"
+      ],
+      "03_在研论文/AIHT2027/补充07/留出冻结.sha256": [
+        "03_在研论文/AIHT2027/补充07/留出冻结.sha256",
+        "2e3788fad0749e699ff9e3b54688fa147991043eb8dd2e25024a544c76f82f5b"
+      ],
+      "03_在研论文/AIHT2027/补充07/计时冻结.sha256": [
+        "03_在研论文/AIHT2027/补充07/计时冻结.sha256",
+        "e2f8bf20f64b13958342ea1580af4139c6845511acc522e54aba1192c1728504"
+      ],
+      "03_在研论文/AIHT2027/补充07/计时复算.txt": [
+        "03_在研论文/AIHT2027/补充07/计时复算.txt",
+        "82cb8c03152368a2e1521ab3e2f94cad98d92724de875e892d128a46e67c242f"
+      ],
+      "03_在研论文/AIHT2027/补充07/追加核验.txt": [
+        "03_在研论文/AIHT2027/补充07/追加核验.txt",
+        "2c5ab8599cf57c1ce1bba349d954826cb7e0de33a760a3b21b9fa243b081cee3"
+      ]
+    }
+  },
+  "AIHT外部输入": [
+    "90_共享实验资源/环境依赖/R03依赖/model/config.json",
+    "90_共享实验资源/环境依赖/R03依赖/model/generation_config.json",
+    "90_共享实验资源/环境依赖/R03依赖/model/model.safetensors",
+    "90_共享实验资源/环境依赖/R03依赖/model/tokenizer.json",
+    "90_共享实验资源/环境依赖/R03依赖/model/tokenizer_config.json",
+    "90_共享实验资源/环境依赖/R04依赖/coral.tflite",
+    "90_共享实验资源/环境依赖/R04依赖/ddpm/config.json",
+    "90_共享实验资源/环境依赖/R04依赖/ddpm/diffusion_pytorch_model.safetensors",
+    "90_共享实验资源/环境依赖/R04依赖/ddpm/scheduler_config.json",
+    "90_共享实验资源/环境依赖/R04依赖/runtime/sg/sglang/srt/managers/schedule_batch.py",
+    "90_共享实验资源/环境依赖/R04依赖/runtime/sg/sglang/srt/managers/scheduler.py",
+    "90_共享实验资源/环境依赖/R04依赖/runtime/sg/sglang/srt/mem_cache/allocator.py",
+    "90_共享实验资源/环境依赖/R04依赖/runtime/sg/sglang/srt/mem_cache/base_prefix_cache.py",
+    "90_共享实验资源/环境依赖/R04依赖/runtime/sg/sglang/srt/mem_cache/cache_init_params.py",
+    "90_共享实验资源/环境依赖/R04依赖/runtime/sg/sglang/srt/mem_cache/common.py",
+    "90_共享实验资源/环境依赖/R04依赖/runtime/sg/sglang/srt/mem_cache/evict_policy.py",
+    "90_共享实验资源/环境依赖/R04依赖/runtime/sg/sglang/srt/mem_cache/radix_cache.py"
+  ]
+}

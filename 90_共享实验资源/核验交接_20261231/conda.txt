@@ -1,0 +1,13 @@
+conda 26.7.2
+
+# conda environments:
+#
+# * -> active
+# + -> frozen
+base                     /home/z/miniconda3
+lerobot                  /home/z/miniconda3/envs/lerobot
+robot                    /home/z/miniconda3/envs/robot
+serialarm                /home/z/miniconda3/envs/serialarm
+utils39                  /home/z/miniconda3/envs/utils39
+workstation              /home/z/miniconda3/envs/workstation
+

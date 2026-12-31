@@ -1,0 +1,12 @@
+记录目录 /home/z/Documents/Research/90_共享实验资源/公式试算记录/cpu-20261231T064427Z-ec48193c
+执行设备 cpu 
+A05 202 max_abs 1.1102230246251565e-16 PASS
+H03 45248 max_abs 1.1102230246251565e-16 PASS
+3.1 156 max_abs 0.0 PASS
+2.5_synthetic 1024 max_abs 1.0408340855860843e-17 PASS
+CPU passed cpu-20261231T064427Z-ec48193c
+A05 202 与 CPU 基准的最大绝对差 0.0
+H03 45248 与 CPU 基准的最大绝对差 0.0
+3.1 156 与 CPU 基准的最大绝对差 0.0
+2.5_synthetic 1024 与 CPU 基准的最大绝对差 0.0
+CPU 核对通过 cpu-20261231T064427Z-ec48193c 总数 46630
