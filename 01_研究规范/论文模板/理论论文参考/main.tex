@@ -1,0 +1,43 @@
+% XeLaTeX 独立写作骨架。匿名、版面及引文样式按投稿要求调整。
+\documentclass[UTF8,11pt]{ctexart}
+\usepackage{amsmath,amssymb,amsthm,booktabs,hyperref}
+\newtheorem{theorem}{定理}
+\newtheorem{lemma}[theorem]{引理}
+\newtheorem{example}[theorem]{反例}
+\newcommand{\todoitem}[1]{\textbf{〔待填：#1〕}}
+\title{研究对象与核心理论结果}
+\author{匿名研究稿}
+\date{}
+\begin{document}
+\maketitle
+\begin{abstract}
+\todoitem{问题、模型、主界及保证边界}
+\end{abstract}
+\section{研究问题与最近邻}
+\todoitem{与原文定理逐式对照，写出未解决的差异}
+\section{模型、信息结构与假设}
+\todoitem{随机对象、对手时序、资源预算与评价函数}
+\section{主定理与算法}
+\begin{theorem}\label{thm:main}
+\todoitem{C01：假设、量词、结论及常数}
+\end{theorem}
+\begin{proof}
+\todoitem{逐步推导并核对退化边界}
+\end{proof}
+\begin{example}
+\todoitem{放宽哪条条件会推翻定理 \ref{thm:main}}
+\end{example}
+\section{数值核验}
+\begin{tabular}{llll}
+\toprule
+配置 & 参照 & 本文 & 误差定义\\
+\midrule
+\todoitem{运行编号} & 待填 & 待填 & 待填\\
+\bottomrule
+\end{tabular}
+\section{局限与结论}
+\todoitem{失败配置、影响、外推边界和披露}
+\appendix
+\section{证明补充与复现}
+\todoitem{完整推导、原始输出、环境和运行入口}
+\end{document}
